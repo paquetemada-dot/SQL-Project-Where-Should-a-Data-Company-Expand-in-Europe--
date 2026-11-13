@@ -37,37 +37,49 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 - **Stack Overflow Developer Survey 2025:** licensed under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). © Stack Exchange, Inc. The file in the data folder is a reduced version (selected columns and countries) and is shared under the same license.
 
 
-⚠️## Questions Answered
+## Data Dictionary
 
-The following are a few of the questions that are answered in the project (check out <a href="https://github.com/avishek09/Music-Store-Analysis/blob/main/analysis.sql">analysis.sql</a> file for the rest):
+<details>
+<summary>Table: [table_name]</summary>
 
-* What are the most popular genres of music?
-* What are the most popular artists?
-* What are the most popular songs?
-* What are the average prices of different types of music?
-* What are the most popular countries for music purchases?
+| Column | Description | Unit |
+|---|---|---|
+| [column] | [what it means] | [unit] |
 
-⚠️## Results
+</details>
 
-The results of the project are as follows:
+## Business Questions
 
-* The most popular genre of music is "Rock".
-* The most popular artist is "Queens".
-* The most popular song is "War Pigs".
-* The average price of an album is $1.
-* The most popular country for music purchases is the United States.
+### Question 1
 
-⚠️## Conclusion
+**[Write the question in one sentence.]**
 
-The project was successful in answering the set of questions about the store's business performance. The results of the project can be used by the store to make decisions about its marketing and product offerings.
+**Result:** [table or chart]
 
+**Insight:** [one sentence on what the numbers say]
 
-<!--## How to Contribute
+<details>
+<summary>SQL query</summary>
 
-If you created an application or package and would like other developers to contribute it, you can include guidelines for how to do so. The [Contributor Covenant](https://www.contributor-covenant.org/) is an industry standard, but you can always write your own if you'd prefer.-->
+```sql
+-- Paste your query here
+```
 
+</details>
 
+(Full file: [04_pergunta1_emprego_tic.sql](LINK))
 
-<!-- ## Conclusion
+### Question 2
 
-The project was successful in answering the set of questions about the store's business performance. The results of the project can be used by the store to make decisions about its marketing and product offerings.
+[Repeat the same structure]
+
+## Limitations
+
+* [Sample size, e.g., the Stack Overflow survey is self-selected, not a random sample]
+* [Salary data from Eurostat is not specific to ICT roles]
+* [Reference year differences between sources]
+* [Countries excluded and why]
+
+## Author
+
+[Your name], [short description]. [LinkedIn](LINK)
