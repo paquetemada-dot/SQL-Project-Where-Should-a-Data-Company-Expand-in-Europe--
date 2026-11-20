@@ -49,8 +49,7 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 
 ## Data Dictionary
 
-⚠️Os nomes das tabelas têm de ser os que usares no DuckDB. Se mudares algum, atualiza esta lista.
-⚠️Se acrescentares colunas calculadas na análise (por exemplo ict_grad_pct), junta-as aqui.
+⚠️Os nomes das tabelas têm de ser os que usares no DuckDB. Se mudares algum, atualiza esta lista. | Se acrescentares colunas calculadas na análise (por exemplo ict_grad_pct), junta-as aqui.
 
 All data refers to 2022. Empty cells mean the country has no value in the source.
 
