@@ -54,24 +54,21 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 </details>
 
 ## Data Cleaning
-All sources were reduced to 2022 and to European countries present in every dataset. Full log:[docs/data_cleaning.md](docs/data_cleaning.md)
+
+All sources were reduced to 2022 and to the European countries present in every dataset. Full log: [docs/data_cleaning.md](docs/data_cleaning.md).
 
 **Stack Overflow (data or business analysts)**
-- Kept only full-time employees at organisations with 10 or more employees, to match the Eurostat scope. [X rows removed]
-- Used ConvertedCompYearly (already in USD) instead of CompTotal, which is in each respondent's local currency.
-- Removed implausible salaries (below [X] or above [Y] USD). [N rows removed]
-- Removed non-European countries and kept only countries with at least [N] responses. [N countries kept]
-- Standardised country names to match Eurostat (for example, "United Kingdom of Great Britain and Northern Ireland").
+- Kept 32 European countries, full-time employees (including those who also freelance) at organisations with 10 or more employees, to match the Eurostat scope.
+- Used ConvertedCompYearly (already in USD) and removed implausible salaries (below 5,000 or above 500,000 USD).
+- Final extract: 1,940 to 429 rows.
 
 **Eurostat (earnings, ICT specialists, graduates)**
-- Removed aggregate rows (EU-27, euro area) and non-European countries.
-- Kept only the 2022 values and the Total column for earnings.
-- Calculated ICT graduates as a share of all graduates (ict_grad_pct).
-- Countries with no data in a source were excluded. [list]
+- Removed aggregate rows (EU-27, euro area). The EU-27 values are kept as benchmarks in a separate table, eu_reference.
+- Kept only countries present in all three files.
 
 **Joining the sources**
-- Built a single country table with standard names, used as the join key for all datasets.
-- Final sample: [N] countries present in all sources.
+- Country names match across all files, so country is the join key.
+- Final sample: 33 countries. North Macedonia has no Stack Overflow responses.
 
 ## Business Questions
 
