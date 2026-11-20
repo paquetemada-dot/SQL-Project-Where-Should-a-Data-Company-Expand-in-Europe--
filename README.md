@@ -103,6 +103,7 @@ All sources were reduced to 2022 and to European countries present in every data
 * Eurostat earnings only cover companies with 10 or more employees, which leaves out microenterprises and many startups. The Stack Overflow data was filtered to the same size range for consistency.
 * The Stack Overflow extract excludes analysts who did not report a salary.
 * Only countries with at least [N] Stack Overflow responses were compared, so smaller countries are excluded.
+* The European median salary is calculated across [the N countries in the final comparison / the 37 countries in the Eurostat earnings file, excluding the EU-27 and euro area aggregates]. Each country counts equally, with no weighting by size, so small countries influence the median as much as large ones.
 * Countries not covered: [list, and why].
 
 ## Author
