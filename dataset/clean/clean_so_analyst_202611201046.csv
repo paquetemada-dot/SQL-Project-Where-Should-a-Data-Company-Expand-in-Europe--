@@ -1,0 +1,430 @@
+country,dev_type,salary_usd,employment,org_size
+Norway,Academic researcher;Data or business analyst,62223,"Employed, full-time","1,000 to 4,999 employees"
+Germany,Academic researcher;Data or business analyst;Scientist,38388,"Employed, full-time",10 to 19 employees
+Sweden,Academic researcher;Data or business analyst;Scientist,53628,"Employed, full-time",100 to 499 employees
+Netherlands,Academic researcher;Data or business analyst;Scientist,55455,"Employed, full-time",100 to 499 employees
+Germany,Academic researcher;Data or business analyst;Scientist;Blockchain,31993,"Employed, full-time","10,000 or more employees"
+Germany,Academic researcher;Project manager;Data or business analyst,63984,"Employed, full-time","10,000 or more employees"
+Ireland,Cloud infrastructure engineer;Data or business analyst,58654,"Employed, full-time","5,000 to 9,999 employees"
+Poland,Data or business analyst,13872,"Employed, full-time","1,000 to 4,999 employees"
+Hungary,Data or business analyst,17412,"Employed, full-time",20 to 99 employees
+Italy,Data or business analyst,26661,"Employed, full-time",20 to 99 employees
+Hungary,Data or business analyst,28116,"Employed, full-time","10,000 or more employees"
+Spain,Data or business analyst,28794,"Employed, full-time",100 to 499 employees
+Estonia,Data or business analyst,31992,"Employed, full-time",20 to 99 employees
+Poland,Data or business analyst,33300,"Employed, full-time;Independent contractor, freelancer, or self-employed",100 to 499 employees
+Ireland,Data or business analyst,34126,"Employed, full-time",10 to 19 employees
+Italy,Data or business analyst,35192,"Employed, full-time","10,000 or more employees"
+Poland,Data or business analyst,39313,"Employed, full-time","1,000 to 4,999 employees"
+Poland,Data or business analyst,41628,"Employed, full-time","10,000 or more employees"
+Poland,Data or business analyst,44400,"Employed, full-time","1,000 to 4,999 employees"
+Germany,Data or business analyst,47990,"Employed, full-time",100 to 499 employees
+Netherlands,Data or business analyst,47990,"Employed, full-time","10,000 or more employees"
+Spain,Data or business analyst,49056,"Employed, full-time",100 to 499 employees
+Germany,Data or business analyst,49056,"Employed, full-time","10,000 or more employees"
+France,Data or business analyst,52255,"Employed, full-time",500 to 999 employees
+Spain,Data or business analyst,61853,"Employed, full-time","10,000 or more employees"
+Belgium,Data or business analyst,63984,"Employed, full-time",20 to 99 employees
+Netherlands,Data or business analyst,63986,"Employed, full-time",20 to 99 employees
+France,Data or business analyst,79983,"Employed, full-time","1,000 to 4,999 employees"
+Luxembourg,Data or business analyst,127972,"Employed, full-time","10,000 or more employees"
+Ireland,Data or business analyst,213287,"Employed, full-time",20 to 99 employees
+Italy,Data or business analyst,332724,"Employed, full-time","1,000 to 4,999 employees"
+France,Data or business analyst;Blockchain,40525,"Employed, full-time","10,000 or more employees"
+Poland,Data or business analyst;Marketing or sales professional,19428,"Employed, full-time;Independent contractor, freelancer, or self-employed","1,000 to 4,999 employees"
+Portugal,Data or business analyst;Marketing or sales professional,78916,"Employed, full-time",10 to 19 employees
+Switzerland,Data or business analyst;Marketing or sales professional,96759,"Employed, full-time",100 to 499 employees
+Belgium,Data or business analyst;Product manager,58654,"Employed, full-time","10,000 or more employees"
+Greece,Data or business analyst;Scientist,28261,"Employed, full-time","1,000 to 4,999 employees"
+Austria,Data or business analyst;Scientist,106644,"Employed, full-time","10,000 or more employees"
+Croatia,Data or business analyst;System administrator,19548,"Employed, full-time","10,000 or more employees"
+Germany,Data scientist or machine learning specialist;Academic researcher;Data or business analyst;Scientist,44796,"Employed, full-time","5,000 to 9,999 employees"
+France,Data scientist or machine learning specialist;Cloud infrastructure engineer;Data or business analyst,34548,"Employed, full-time","1,000 to 4,999 employees"
+Finland,Data scientist or machine learning specialist;Cloud infrastructure engineer;Data or business analyst,58654,"Employed, full-time",10 to 19 employees
+Romania,Data scientist or machine learning specialist;Data or business analyst,18120,"Employed, full-time","10,000 or more employees"
+Slovenia,Data scientist or machine learning specialist;Data or business analyst,19200,"Employed, full-time",20 to 99 employees
+Greece,Data scientist or machine learning specialist;Data or business analyst,19879,"Employed, full-time","1,000 to 4,999 employees"
+Poland,Data scientist or machine learning specialist;Data or business analyst,22200,"Employed, full-time","1,000 to 4,999 employees"
+Hungary,Data scientist or machine learning specialist;Data or business analyst,22764,"Employed, full-time;Independent contractor, freelancer, or self-employed","10,000 or more employees"
+Spain,Data scientist or machine learning specialist;Data or business analyst,27727,"Employed, full-time",100 to 499 employees
+Poland,Data scientist or machine learning specialist;Data or business analyst,30528,"Employed, full-time","5,000 to 9,999 employees"
+France,Data scientist or machine learning specialist;Data or business analyst,34126,"Employed, full-time","1,000 to 4,999 employees"
+Spain,Data scientist or machine learning specialist;Data or business analyst,34126,"Employed, full-time",20 to 99 employees
+Ireland,Data scientist or machine learning specialist;Data or business analyst,36259,"Employed, full-time","10,000 or more employees"
+Poland,Data scientist or machine learning specialist;Data or business analyst,40800,"Employed, full-time",20 to 99 employees
+Czechia,"Developer, front-end;Developer, full-stack;Data or business analyst",51960,"Employed, full-time","10,000 or more employees"
+Poland,Data scientist or machine learning specialist;Data or business analyst,41628,"Employed, full-time","10,000 or more employees"
+Netherlands,Data scientist or machine learning specialist;Data or business analyst,42228,"Employed, full-time",100 to 499 employees
+France,Data scientist or machine learning specialist;Data or business analyst,42657,"Employed, full-time","10,000 or more employees"
+Italy,Data scientist or machine learning specialist;Data or business analyst,42657,"Employed, full-time","1,000 to 4,999 employees"
+Belgium,Data scientist or machine learning specialist;Data or business analyst,44796,"Employed, full-time",20 to 99 employees
+France,Data scientist or machine learning specialist;Data or business analyst,45857,"Employed, full-time","10,000 or more employees"
+France,Data scientist or machine learning specialist;Data or business analyst,47990,"Employed, full-time","10,000 or more employees"
+Sweden,Data scientist or machine learning specialist;Data or business analyst,49368,"Employed, full-time",20 to 99 employees
+Ireland,Data scientist or machine learning specialist;Data or business analyst,51189,"Employed, full-time",500 to 999 employees
+Sweden,Data scientist or machine learning specialist;Data or business analyst,60948,"Employed, full-time","1,000 to 4,999 employees"
+Germany,Data scientist or machine learning specialist;Data or business analyst,63984,"Employed, full-time",20 to 99 employees
+Netherlands,Data scientist or machine learning specialist;Data or business analyst,63986,"Employed, full-time",10 to 19 employees
+Germany,Data scientist or machine learning specialist;Data or business analyst,74651,"Employed, full-time","5,000 to 9,999 employees"
+Germany,Data scientist or machine learning specialist;Data or business analyst,76788,"Employed, full-time",10 to 19 employees
+Netherlands,Data scientist or machine learning specialist;Data or business analyst,78618,"Employed, full-time","10,000 or more employees"
+Norway,Data scientist or machine learning specialist;Data or business analyst,82964,"Employed, full-time","10,000 or more employees"
+Spain,Data scientist or machine learning specialist;Data or business analyst,85315,"Employed, full-time","10,000 or more employees"
+Norway,Data scientist or machine learning specialist;Data or business analyst,90224,"Employed, full-time","1,000 to 4,999 employees"
+Italy,Data scientist or machine learning specialist;Data or business analyst;Product manager,74651,"Employed, full-time",20 to 99 employees
+Germany,Data scientist or machine learning specialist;Data or business analyst;Scientist,119016,"Employed, full-time",100 to 499 employees
+Netherlands,"Data scientist or machine learning specialist;Developer, back-end;Academic researcher;Data or business analyst;Scientist",106644,"Employed, full-time","1,000 to 4,999 employees"
+Malta,"Data scientist or machine learning specialist;Developer, back-end;Data or business analyst",23462,"Employed, full-time",20 to 99 employees
+France,"Data scientist or machine learning specialist;Developer, back-end;Data or business analyst",42657,"Employed, full-time",100 to 499 employees
+Germany,"Data scientist or machine learning specialist;Developer, back-end;Data or business analyst;System administrator",127972,"Employed, full-time","10,000 or more employees"
+Slovakia,"Data scientist or machine learning specialist;Developer, back-end;Database administrator;Cloud infrastructure engineer;Data or business analyst;Senior Executive (C-Suite, VP, etc.)",44796,"Employed, full-time",10 to 19 employees
+Norway,"Data scientist or machine learning specialist;Developer, back-end;Database administrator;Cloud infrastructure engineer;Data or business analyst;Senior Executive (C-Suite, VP, etc.)",114076,"Employed, full-time",100 to 499 employees
+Croatia,"Data scientist or machine learning specialist;Developer, back-end;Database administrator;Data or business analyst;System administrator",26352,"Employed, full-time",10 to 19 employees
+Spain,"Data scientist or machine learning specialist;Developer, back-end;Database administrator;DevOps specialist;Data or business analyst",27194,"Employed, full-time","10,000 or more employees"
+Poland,"Data scientist or machine learning specialist;Developer, back-end;DevOps specialist;Data or business analyst;System administrator",44400,"Employed, full-time","1,000 to 4,999 employees"
+Slovenia,"Data scientist or machine learning specialist;Developer, back-end;Engineering manager;Data or business analyst",149301,"Employed, full-time",100 to 499 employees
+Bosnia and Herzegovina,"Data scientist or machine learning specialist;Developer, desktop or enterprise applications;Data or business analyst",16368,"Employed, full-time","1,000 to 4,999 employees"
+Spain,"Data scientist or machine learning specialist;Developer, front-end;Database administrator;Data or business analyst;Designer;System administrator;Security professional",28794,"Employed, full-time",100 to 499 employees
+Germany,"Data scientist or machine learning specialist;Developer, front-end;Developer, full-stack;Developer, back-end;Database administrator;Project manager;Cloud infrastructure engineer;Data or business analyst",98112,"Employed, full-time",20 to 99 employees
+Spain,"Data scientist or machine learning specialist;Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Database administrator;Developer, embedded applications or devices;Cloud infrastructure engineer;Data or business analyst;Designer",47990,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Data scientist or machine learning specialist;Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Database administrator;Academic researcher;DevOps specialist;Developer, game or graphics;Data or business analyst;Scientist;Product manager;System administrator",72983,"Employed, full-time","10,000 or more employees"
+Germany,"Data scientist or machine learning specialist;Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Developer, embedded applications or devices;Data or business analyst;Product manager",79983,"Employed, full-time","10,000 or more employees"
+France,"Data scientist or machine learning specialist;Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Developer, mobile;Engineering manager;DevOps specialist;Developer, embedded applications or devices;Project manager;Cloud infrastructure engineer;Data or business analyst;Product manager",42657,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Data scientist or machine learning specialist;Developer, front-end;Developer, full-stack;Developer, back-end;Developer, QA or test;Developer, mobile;Database administrator;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",95979,"Employed, full-time",500 to 999 employees
+Norway,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Database administrator;Other (please specify):;Data or business analyst",53927,"Employed, full-time","5,000 to 9,999 employees"
+Netherlands,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Database administrator;Project manager;Data or business analyst;Designer;Product manager;System administrator;Security professional",63986,"Employed, full-time","1,000 to 4,999 employees"
+France,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Database administrator;Project manager;Cloud infrastructure engineer;Data or business analyst;System administrator;Security professional",104511,"Employed, full-time;Independent contractor, freelancer, or self-employed","1,000 to 4,999 employees"
+Netherlands,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Engineering manager;Database administrator;Developer, embedded applications or devices;Project manager;Cloud infrastructure engineer;Data or business analyst;Designer;Product manager;Marketing or sales professional",117308,"Employed, full-time",500 to 999 employees
+Slovenia,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Academic researcher;Developer, embedded applications or devices;Cloud infrastructure engineer;Data or business analyst;Product manager;Security professional",63984,"Employed, full-time",20 to 99 employees
+Spain,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, QA or test;Database administrator;DevOps specialist;Cloud infrastructure engineer;Data or business analyst;Designer;Blockchain",106644,"Employed, full-time",20 to 99 employees
+Sweden,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Engineering manager;Database administrator;Academic researcher;Project manager;Data or business analyst;Scientist;Product manager;System administrator",61560,"Employed, full-time",20 to 99 employees
+Finland,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Engineer, site reliability;Developer, full-stack;Developer, back-end;Database administrator;DevOps specialist;Cloud infrastructure engineer;Data or business analyst;Designer;System administrator;Security professional",76788,"Employed, full-time;Independent contractor, freelancer, or self-employed","10,000 or more employees"
+Germany,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Engineer, site reliability;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Developer, mobile;Educator;Engineering manager;Database administrator;Academic researcher;DevOps specialist;Developer, embedded applications or devices;Project manager;Cloud infrastructure engineer;Data or business analyst;Designer;System administrator;Marketing or sales professional;Security professional",42657,"Employed, full-time",20 to 99 employees
+Norway,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Engineer, site reliability;Developer, full-stack;Developer, back-end;Developer, mobile;Database administrator;DevOps specialist;Developer, embedded applications or devices;Data or business analyst;Security professional",98520,"Employed, full-time",20 to 99 employees
+Netherlands,"Data scientist or machine learning specialist;Developer, front-end;Engineer, data;Engineer, site reliability;Developer, full-stack;Developer, back-end;Developer, QA or test;Developer, mobile;Educator;Engineering manager;Database administrator;DevOps specialist;Project manager;Cloud infrastructure engineer;Data or business analyst;Designer;Product manager;Senior Executive (C-Suite, VP, etc.);System administrator;Marketing or sales professional;Security professional",83184,"Employed, full-time",20 to 99 employees
+Greece,"Data scientist or machine learning specialist;Developer, full-stack;Data or business analyst",19516,"Employed, full-time","10,000 or more employees"
+Italy,"Data scientist or machine learning specialist;Developer, full-stack;Data or business analyst",31993,"Employed, full-time",100 to 499 employees
+Sweden,"Data scientist or machine learning specialist;Developer, full-stack;Data or business analyst",49980,"Employed, full-time",500 to 999 employees
+Slovenia,"Data scientist or machine learning specialist;Developer, full-stack;Data or business analyst;Scientist",63984,"Employed, full-time;Independent contractor, freelancer, or self-employed",20 to 99 employees
+Italy,"Data scientist or machine learning specialist;Developer, full-stack;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",58654,"Employed, full-time",500 to 999 employees
+France,"Data scientist or machine learning specialist;Developer, full-stack;Educator;Data or business analyst;Senior Executive (C-Suite, VP, etc.)",74651,"Employed, full-time;Independent contractor, freelancer, or self-employed",10 to 19 employees
+Romania,"Data scientist or machine learning specialist;Developer, QA or test;DevOps specialist;Data or business analyst",93180,"Employed, full-time","10,000 or more employees"
+Poland,Data scientist or machine learning specialist;Educator;Data or business analyst,47172,"Employed, full-time;Independent contractor, freelancer, or self-employed","1,000 to 4,999 employees"
+Spain,Data scientist or machine learning specialist;Educator;Data or business analyst,47990,"Employed, full-time",20 to 99 employees
+France,Data scientist or machine learning specialist;Educator;Data or business analyst,53322,"Employed, full-time","10,000 or more employees"
+Germany,Data scientist or machine learning specialist;Educator;Data or business analyst,138637,"Employed, full-time","10,000 or more employees"
+Germany,Data scientist or machine learning specialist;Educator;Data or business analyst;Scientist;Product manager,60787,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Data scientist or machine learning specialist;Engineer, data;Academic researcher;Data or business analyst",95979,"Employed, full-time","1,000 to 4,999 employees"
+Sweden,"Data scientist or machine learning specialist;Engineer, data;Cloud infrastructure engineer;Data or business analyst",73136,"Employed, full-time","5,000 to 9,999 employees"
+Ireland,"Data scientist or machine learning specialist;Engineer, data;Cloud infrastructure engineer;Data or business analyst;System administrator",117308,"Employed, full-time",100 to 499 employees
+Greece,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",21329,"Employed, full-time",10 to 19 employees
+Portugal,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",31993,"Employed, full-time","1,000 to 4,999 employees"
+Netherlands,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",44790,"Employed, full-time",10 to 19 employees
+Slovenia,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",47988,"Employed, full-time;Independent contractor, freelancer, or self-employed",100 to 499 employees
+Spain,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",53322,"Employed, full-time","10,000 or more employees"
+Germany,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",55452,"Employed, full-time",100 to 499 employees
+Sweden,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",57900,"Employed, full-time",20 to 99 employees
+Netherlands,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",76783,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",79983,"Employed, full-time","10,000 or more employees"
+Germany,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",101312,"Employed, full-time","10,000 or more employees"
+Switzerland,"Data scientist or machine learning specialist;Engineer, data;Data or business analyst",103419,"Employed, full-time","10,000 or more employees"
+Belgium,"Data scientist or machine learning specialist;Engineer, data;Database administrator;Cloud infrastructure engineer;Data or business analyst",31992,"Employed, full-time","10,000 or more employees"
+France,"Data scientist or machine learning specialist;Engineer, data;Database administrator;Data or business analyst",57588,"Employed, full-time","1,000 to 4,999 employees"
+France,"Data scientist or machine learning specialist;Engineer, data;Database administrator;Data or business analyst",58654,"Employed, full-time",500 to 999 employees
+Italy,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;Academic researcher;Data or business analyst;Scientist",76788,"Employed, full-time","1,000 to 4,999 employees"
+Austria,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;Academic researcher;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",37116,"Employed, full-time",20 to 99 employees
+Czechia,"Developer, front-end;Developer, back-end;Database administrator;DevOps specialist;Cloud infrastructure engineer;Data or business analyst;System administrator;Security professional",41568,"Employed, full-time;Independent contractor, freelancer, or self-employed",20 to 99 employees
+Netherlands,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;Cloud infrastructure engineer;Data or business analyst",60787,"Employed, full-time","1,000 to 4,999 employees"
+Belgium,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;Database administrator;Academic researcher;Cloud infrastructure engineer;Data or business analyst;Scientist",63984,"Employed, full-time",100 to 499 employees
+Spain,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;Database administrator;Data or business analyst",142000,"Employed, full-time",100 to 499 employees
+Slovakia,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;Developer, desktop or enterprise applications;Data or business analyst",46070,"Employed, full-time",100 to 499 employees
+Spain,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;DevOps specialist;Developer, embedded applications or devices;Data or business analyst;System administrator",23040,"Employed, full-time",10 to 19 employees
+Sweden,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;Developer, QA or test;Data or business analyst",52416,"Employed, full-time","1,000 to 4,999 employees"
+Austria,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;Developer, QA or test;Data or business analyst;Scientist",74651,"Employed, full-time",500 to 999 employees
+Bulgaria,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;Developer, QA or test;Educator;Database administrator;Data or business analyst;Product manager",27264,"Employed, full-time",20 to 99 employees
+Italy,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",44790,"Employed, full-time","5,000 to 9,999 employees"
+Romania,"Data scientist or machine learning specialist;Engineer, data;Developer, back-end;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",82961,"Employed, full-time","10,000 or more employees"
+Poland,"Data scientist or machine learning specialist;Engineer, data;Developer, desktop or enterprise applications;Data or business analyst",23150,"Employed, full-time;Independent contractor, freelancer, or self-employed",100 to 499 employees
+Spain,"Data scientist or machine learning specialist;Engineer, data;Developer, desktop or enterprise applications;Data or business analyst",36576,"Employed, full-time",100 to 499 employees
+France,"Data scientist or machine learning specialist;Engineer, data;Developer, full-stack;Cloud infrastructure engineer;Data or business analyst",40525,"Employed, full-time","1,000 to 4,999 employees"
+Belgium,"Data scientist or machine learning specialist;Engineer, data;Developer, full-stack;Data or business analyst",42657,"Employed, full-time","10,000 or more employees"
+Poland,"Data scientist or machine learning specialist;Engineer, data;Developer, full-stack;Data or business analyst",61281,"Employed, full-time","1,000 to 4,999 employees"
+France,"Data scientist or machine learning specialist;Engineer, data;Developer, full-stack;Database administrator;Data or business analyst",63986,"Employed, full-time",100 to 499 employees
+Sweden,"Data scientist or machine learning specialist;Engineer, data;Developer, full-stack;Database administrator;Data or business analyst",64608,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Data scientist or machine learning specialist;Engineer, data;Developer, full-stack;Developer, back-end;Data or business analyst",106644,"Employed, full-time",20 to 99 employees
+Germany,"Data scientist or machine learning specialist;Engineer, data;Developer, full-stack;Developer, desktop or enterprise applications;Academic researcher;Developer, embedded applications or devices;Cloud infrastructure engineer;Data or business analyst;Scientist",53322,"Employed, full-time",500 to 999 employees
+Bulgaria,"Data scientist or machine learning specialist;Engineer, data;Developer, QA or test;Data or business analyst",32712,"Employed, full-time",100 to 499 employees
+Netherlands,"Data scientist or machine learning specialist;Engineer, data;Educator;Data or business analyst",74220,"Employed, full-time","1,000 to 4,999 employees"
+Norway,"Data scientist or machine learning specialist;Engineer, data;Engineering manager;Data or business analyst",124447,"Employed, full-time","10,000 or more employees"
+Germany,"Data scientist or machine learning specialist;Engineer, data;Project manager;Data or business analyst",95979,"Employed, full-time","10,000 or more employees"
+Germany,"Data scientist or machine learning specialist;Engineer, data;Project manager;Data or business analyst",117308,"Employed, full-time","1,000 to 4,999 employees"
+Poland,Data scientist or machine learning specialist;Other (please specify):;Data or business analyst,15264,"Employed, full-time","10,000 or more employees"
+France,Data scientist or machine learning specialist;Other (please specify):;Data or business analyst,28152,"Employed, full-time",20 to 99 employees
+Poland,Data scientist or machine learning specialist;Other (please specify):;Data or business analyst,51336,"Employed, full-time",500 to 999 employees
+France,Data scientist or machine learning specialist;Student;Academic researcher;Data or business analyst;Scientist,34126,"Employed, full-time","10,000 or more employees"
+Switzerland,Data scientist or machine learning specialist;Student;Academic researcher;Data or business analyst;Scientist,51710,"Employed, full-time","5,000 to 9,999 employees"
+Poland,Database administrator;Data or business analyst,20808,"Employed, full-time","1,000 to 4,999 employees"
+Germany,Database administrator;Data or business analyst,61428,"Employed, full-time",100 to 499 employees
+Sweden,Database administrator;Data or business analyst,79236,"Employed, full-time","10,000 or more employees"
+Germany,Database administrator;Data or business analyst;Designer,59720,"Employed, full-time",10 to 19 employees
+Sweden,Database administrator;Data or business analyst;Designer;System administrator,57288,"Employed, full-time",100 to 499 employees
+Switzerland,Database administrator;Other (please specify):;Data or business analyst,117900,"Employed, full-time","10,000 or more employees"
+Switzerland,Database administrator;Project manager;Data or business analyst;System administrator,167540,"Employed, full-time","10,000 or more employees"
+Poland,"Developer, back-end;Cloud infrastructure engineer;Data or business analyst",44400,"Employed, full-time;Independent contractor, freelancer, or self-employed",20 to 99 employees
+Germany,"Developer, back-end;Cloud infrastructure engineer;Data or business analyst;System administrator",44790,"Employed, full-time","1,000 to 4,999 employees"
+Italy,"Developer, back-end;Data or business analyst",24312,"Employed, full-time",20 to 99 employees
+Germany,"Developer, back-end;Data or business analyst",25596,"Employed, full-time",20 to 99 employees
+Italy,"Developer, back-end;Data or business analyst",26661,"Employed, full-time",20 to 99 employees
+Poland,"Developer, back-end;Data or business analyst",27756,"Employed, full-time","1,000 to 4,999 employees"
+Spain,"Developer, back-end;Data or business analyst",31993,"Employed, full-time",10 to 19 employees
+Germany,"Developer, back-end;Data or business analyst",38392,"Employed, full-time;Independent contractor, freelancer, or self-employed","1,000 to 4,999 employees"
+Spain,"Developer, back-end;Data or business analyst",42657,"Employed, full-time",100 to 499 employees
+France,"Developer, back-end;Data or business analyst",47990,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Developer, back-end;Data or business analyst",51192,"Employed, full-time","1,000 to 4,999 employees"
+Poland,"Developer, back-end;Data or business analyst",55500,"Employed, full-time","10,000 or more employees"
+Netherlands,"Developer, back-end;Data or business analyst",70380,"Employed, full-time",10 to 19 employees
+Portugal,"Developer, back-end;Data or business analyst",72518,"Employed, full-time","1,000 to 4,999 employees"
+France,"Developer, back-end;Data or business analyst",74651,"Employed, full-time","10,000 or more employees"
+Poland,"Developer, back-end;Data or business analyst",74928,"Employed, full-time","1,000 to 4,999 employees"
+Denmark,"Developer, back-end;Data or business analyst",86040,"Employed, full-time","10,000 or more employees"
+Germany,"Developer, back-end;Data or business analyst",95979,"Employed, full-time",20 to 99 employees
+Netherlands,"Developer, back-end;Data or business analyst;Designer",70380,"Employed, full-time",100 to 499 employees
+Italy,"Developer, back-end;Database administrator;Data or business analyst",25596,"Employed, full-time",100 to 499 employees
+Spain,"Developer, back-end;Database administrator;Data or business analyst",37325,"Employed, full-time",20 to 99 employees
+Slovenia,"Developer, back-end;Database administrator;DevOps specialist;Cloud infrastructure engineer;Data or business analyst;System administrator",51192,"Employed, full-time;Independent contractor, freelancer, or self-employed",100 to 499 employees
+Latvia,"Developer, back-end;Database administrator;DevOps specialist;Data or business analyst;System administrator",44796,"Employed, full-time",20 to 99 employees
+Netherlands,"Developer, back-end;Database administrator;Other (please specify):;Data or business analyst",74651,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Developer, back-end;Developer, desktop or enterprise applications;Data or business analyst",63986,"Employed, full-time",20 to 99 employees
+Germany,"Developer, back-end;Developer, desktop or enterprise applications;Data or business analyst",84456,"Employed, full-time",20 to 99 employees
+France,"Developer, back-end;Developer, desktop or enterprise applications;Data or business analyst;System administrator",15360,"Employed, full-time",10 to 19 employees
+Bulgaria,"Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Data or business analyst",40542,"Employed, full-time",100 to 499 employees
+Bulgaria,"Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Database administrator;Developer, embedded applications or devices;Data or business analyst",32712,"Employed, full-time",10 to 19 employees
+Czechia,Data or business analyst,38973,"Employed, full-time",100 to 499 employees
+Czechia,"Developer, back-end;Database administrator;Data or business analyst",36372,"Employed, full-time","10,000 or more employees"
+Spain,"Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Database administrator;Data or business analyst",44790,"Employed, full-time",20 to 99 employees
+Netherlands,"Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Developer, mobile;Educator;DevOps specialist;Data or business analyst",69318,"Employed, full-time",100 to 499 employees
+Germany,"Developer, back-end;Developer, desktop or enterprise applications;DevOps specialist;Data or business analyst;Designer;Senior Executive (C-Suite, VP, etc.)",69318,"Employed, full-time",20 to 99 employees
+Czechia,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Data or business analyst;Designer;System administrator",36375,"Employed, full-time;Independent contractor, freelancer, or self-employed","1,000 to 4,999 employees"
+Portugal,"Developer, back-end;Developer, QA or test;DevOps specialist;Data or business analyst",28794,"Employed, full-time",20 to 99 employees
+Hungary,"Developer, back-end;DevOps specialist;Data or business analyst",6974,"Employed, full-time",20 to 99 employees
+Netherlands,"Developer, back-end;DevOps specialist;Data or business analyst",106644,"Employed, full-time",20 to 99 employees
+Italy,"Developer, back-end;DevOps specialist;Data or business analyst;System administrator",25596,"Employed, full-time",10 to 19 employees
+Poland,"Developer, back-end;Educator;Data or business analyst",33300,"Employed, full-time",20 to 99 employees
+Italy,"Developer, back-end;Project manager;Data or business analyst",31993,"Employed, full-time",20 to 99 employees
+Italy,"Developer, desktop or enterprise applications;Data or business analyst",31992,"Employed, full-time",500 to 999 employees
+Switzerland,"Developer, desktop or enterprise applications;Data or business analyst",113761,"Employed, full-time",100 to 499 employees
+Italy,"Developer, desktop or enterprise applications;Data or business analyst",152500,"Employed, full-time;Independent contractor, freelancer, or self-employed",10 to 19 employees
+Poland,"Developer, desktop or enterprise applications;Database administrator;Project manager;Data or business analyst",28584,"Employed, full-time;Independent contractor, freelancer, or self-employed","1,000 to 4,999 employees"
+Netherlands,"Developer, desktop or enterprise applications;Database administrator;Project manager;Data or business analyst;Designer;Product manager;System administrator",42168,"Employed, full-time",20 to 99 employees
+France,"Developer, desktop or enterprise applications;Developer, embedded applications or devices;Data or business analyst",30708,"Employed, full-time",10 to 19 employees
+Germany,"Developer, embedded applications or devices;Data or business analyst",68252,"Employed, full-time",10 to 19 employees
+Germany,"Developer, front-end;Data or business analyst",50772,"Employed, full-time",20 to 99 employees
+Sweden,"Developer, front-end;Developer, back-end;Data or business analyst",56076,"Employed, full-time",100 to 499 employees
+Belgium,"Developer, front-end;Developer, back-end;Data or business analyst;System administrator",95339,"Employed, full-time","5,000 to 9,999 employees"
+Greece,"Developer, front-end;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Data or business analyst",19200,"Employed, full-time",100 to 499 employees
+Germany,"Developer, front-end;Developer, back-end;Developer, desktop or enterprise applications;DevOps specialist;Project manager;Data or business analyst;System administrator",89581,"Employed, full-time",20 to 99 employees
+Germany,"Developer, front-end;Developer, back-end;Developer, QA or test;Database administrator;Project manager;Data or business analyst;Designer;System administrator",53322,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Developer, front-end;Developer, back-end;Developer, QA or test;Developer, mobile;Data or business analyst;Designer",42228,"Employed, full-time",20 to 99 employees
+Italy,"Developer, front-end;Developer, back-end;Student;Data or business analyst;Product manager",21756,"Employed, full-time",10 to 19 employees
+Italy,"Developer, front-end;Developer, desktop or enterprise applications;Student;Database administrator;Data or business analyst",18552,"Employed, full-time",100 to 499 employees
+Portugal,"Developer, front-end;Developer, full-stack;Database administrator;Data or business analyst;Designer;System administrator",26661,"Employed, full-time",100 to 499 employees
+Germany,"Developer, front-end;Developer, full-stack;Developer, back-end;Data or business analyst",53322,"Employed, full-time",100 to 499 employees
+Poland,"Developer, front-end;Developer, full-stack;Developer, back-end;Data or business analyst",61056,"Employed, full-time;Independent contractor, freelancer, or self-employed",500 to 999 employees
+Sweden,"Developer, front-end;Developer, full-stack;Developer, back-end;Data or business analyst;Designer;Product manager",51192,"Employed, full-time",20 to 99 employees
+Germany,"Developer, front-end;Developer, full-stack;Developer, back-end;Database administrator;Data or business analyst",25596,"Employed, full-time",20 to 99 employees
+Poland,"Developer, front-end;Developer, full-stack;Developer, back-end;Database administrator;DevOps specialist;Project manager;Data or business analyst",111000,"Employed, full-time;Independent contractor, freelancer, or self-employed",10 to 19 employees
+Poland,"Developer, front-end;Developer, full-stack;Developer, back-end;Database administrator;Project manager;Cloud infrastructure engineer;Data or business analyst;Designer",41628,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Developer, front-end;Developer, full-stack;Developer, back-end;Database administrator;Project manager;Data or business analyst;Designer;System administrator",44796,"Employed, full-time;Independent contractor, freelancer, or self-employed",20 to 99 employees
+Germany,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Developer, embedded applications or devices;Project manager;Data or business analyst;Designer;Product manager;Security professional",213287,"Employed, full-time",500 to 999 employees
+Spain,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Project manager;Data or business analyst;Designer",42657,"Employed, full-time",20 to 99 employees
+Germany,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Data or business analyst",69318,"Employed, full-time",20 to 99 employees
+Italy,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Database administrator;Developer, embedded applications or devices;Data or business analyst",63984,"Employed, full-time",100 to 499 employees
+Portugal,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Database administrator;Developer, embedded applications or devices;Project manager;Data or business analyst;Designer;Product manager",38388,"Employed, full-time;Independent contractor, freelancer, or self-employed","1,000 to 4,999 employees"
+Spain,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Educator;Database administrator;Data or business analyst;Designer",63986,"Employed, full-time",20 to 99 employees
+Norway,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Educator;Database administrator;DevOps specialist;Developer, embedded applications or devices;Project manager;Data or business analyst",62223,"Employed, full-time",100 to 499 employees
+Bosnia and Herzegovina,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Educator;Engineering manager;Database administrator;DevOps specialist;Developer, embedded applications or devices;Developer, game or graphics;Project manager;Data or business analyst;Product manager",32736,"Employed, full-time",10 to 19 employees
+Bosnia and Herzegovina,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Engineering manager;Database administrator;Developer, embedded applications or devices;Data or business analyst;Senior Executive (C-Suite, VP, etc.)",32736,"Employed, full-time",100 to 499 employees
+Romania,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Database administrator;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",153564,"Employed, full-time;Independent contractor, freelancer, or self-employed","10,000 or more employees"
+Italy,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Developer, mobile;Database administrator;Developer, embedded applications or devices;Data or business analyst",25596,"Employed, full-time",100 to 499 employees
+Netherlands,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Developer, mobile;Engineering manager;DevOps specialist;Project manager;Data or business analyst;Designer;Product manager;Senior Executive (C-Suite, VP, etc.)",101312,"Employed, full-time",10 to 19 employees
+Germany,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;DevOps specialist;Cloud infrastructure engineer;Data or business analyst;Security professional",95979,"Employed, full-time;Independent contractor, freelancer, or self-employed",100 to 499 employees
+Germany,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;DevOps specialist;Data or business analyst;Designer;Marketing or sales professional",42657,"Employed, full-time",500 to 999 employees
+Slovenia,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Educator;Database administrator;Project manager;Data or business analyst;Product manager",53322,"Employed, full-time",100 to 499 employees
+Germany,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Educator;Data or business analyst;Product manager",57588,"Employed, full-time",10 to 19 employees
+Iceland,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Educator;Database administrator;Developer, embedded applications or devices;Data or business analyst;Designer;Product manager;System administrator",106644,"Employed, full-time",20 to 99 employees
+Belgium,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Engineering manager;Database administrator;DevOps specialist;Data or business analyst;Security professional",63986,"Employed, full-time",100 to 499 employees
+Portugal,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Engineering manager;Database administrator;DevOps specialist;Developer, embedded applications or devices;Cloud infrastructure engineer;Data or business analyst;System administrator",53322,"Employed, full-time",10 to 19 employees
+Switzerland,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Project manager;Data or business analyst",76944,"Employed, full-time","1,000 to 4,999 employees"
+Denmark,"Developer, front-end;Developer, full-stack;Developer, back-end;Developer, QA or test;Data or business analyst",81732,"Employed, full-time",500 to 999 employees
+Italy,"Developer, front-end;Developer, full-stack;Developer, back-end;DevOps specialist;Data or business analyst",31993,"Employed, full-time;Independent contractor, freelancer, or self-employed","1,000 to 4,999 employees"
+Denmark,"Developer, front-end;Developer, full-stack;Developer, back-end;DevOps specialist;Project manager;Data or business analyst",86035,"Employed, full-time",100 to 499 employees
+Lithuania,"Developer, front-end;Developer, full-stack;Developer, back-end;Educator;Database administrator;DevOps specialist;Project manager;Data or business analyst;Designer;System administrator",71664,"Employed, full-time","10,000 or more employees"
+Poland,"Developer, front-end;Developer, full-stack;Developer, back-end;Educator;Project manager;Data or business analyst;Designer",36072,"Employed, full-time",100 to 499 employees
+Switzerland,"Developer, front-end;Developer, full-stack;Developer, back-end;Engineering manager;Database administrator;DevOps specialist;Cloud infrastructure engineer;Data or business analyst;Product manager;Security professional",95976,"Employed, full-time",20 to 99 employees
+France,"Developer, front-end;Developer, full-stack;Developer, back-end;Student;Educator;Academic researcher;Data or business analyst;Designer",26661,"Employed, full-time",10 to 19 employees
+Greece,"Developer, front-end;Developer, full-stack;Developer, desktop or enterprise applications;Database administrator;Project manager;Data or business analyst;System administrator;Security professional",57588,"Employed, full-time",100 to 499 employees
+Germany,"Developer, front-end;Developer, full-stack;Developer, desktop or enterprise applications;Project manager;Data or business analyst;System administrator",42228,"Employed, full-time","1,000 to 4,999 employees"
+Finland,"Developer, front-end;Developer, full-stack;Project manager;Data or business analyst;Designer;Marketing or sales professional",37325,"Employed, full-time",20 to 99 employees
+Germany,"Developer, front-end;Engineer, data;Developer, back-end;Student;Data or business analyst",17916,"Employed, full-time","10,000 or more employees"
+Italy,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Cloud infrastructure engineer;Data or business analyst",41591,"Employed, full-time",100 to 499 employees
+Finland,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Database administrator;Project manager;Data or business analyst;Designer;System administrator",70380,"Employed, full-time",100 to 499 employees
+Austria,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Data or business analyst;Designer",56521,"Employed, full-time","10,000 or more employees"
+Germany,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Data or business analyst;System administrator",31992,"Employed, full-time",20 to 99 employees
+Germany,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Developer, embedded applications or devices;Cloud infrastructure engineer;Data or business analyst;Designer;System administrator;Security professional",38392,"Employed, full-time",20 to 99 employees
+France,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Developer, embedded applications or devices;Data or business analyst;System administrator",39458,"Employed, full-time;Independent contractor, freelancer, or self-employed",100 to 499 employees
+Sweden,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Database administrator;Developer, embedded applications or devices;Cloud infrastructure engineer;Data or business analyst;Designer;System administrator",78473,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, mobile;Educator;Engineering manager;Database administrator;DevOps specialist;Project manager;Cloud infrastructure engineer;Data or business analyst;Product manager;System administrator",89581,"Employed, full-time",100 to 499 employees
+Hungary,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Developer, mobile;Engineering manager;Database administrator;Data or business analyst;Designer",44796,"Employed, full-time",20 to 99 employees
+Hungary,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Educator;Database administrator;DevOps specialist;Developer, embedded applications or devices;Data or business analyst;Designer",23436,"Employed, full-time",100 to 499 employees
+Poland,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, mobile;Database administrator;Data or business analyst;Designer;Product manager;System administrator",24972,"Employed, full-time","10,000 or more employees"
+Slovakia,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, QA or test;Developer, game or graphics;Data or business analyst;Designer;Security professional",31992,"Employed, full-time",20 to 99 employees
+Poland,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, QA or test;Engineering manager;Database administrator;Project manager;Data or business analyst",16932,"Employed, full-time;Independent contractor, freelancer, or self-employed",100 to 499 employees
+Italy,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Engineering manager;Data or business analyst",58654,"Employed, full-time",20 to 99 employees
+Belgium,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Engineering manager;Database administrator;DevOps specialist;Project manager;Data or business analyst;System administrator",49908,"Employed, full-time",20 to 99 employees
+Norway,"Developer, front-end;Engineer, data;Engineer, site reliability;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Developer, mobile;Educator;Engineering manager;Database administrator;DevOps specialist;Other (please specify):;Developer, game or graphics;Cloud infrastructure engineer;Data or business analyst;Designer;System administrator;Security professional",85038,"Employed, full-time",10 to 19 employees
+Belgium,"Developer, front-end;Engineer, data;Engineer, site reliability;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Engineering manager;DevOps specialist;Other (please specify):;Project manager;Data or business analyst;Product manager;System administrator",69318,"Employed, full-time;Independent contractor, freelancer, or self-employed",20 to 99 employees
+Belgium,"Developer, front-end;Engineer, site reliability;Data or business analyst;Designer",38392,"Employed, full-time",100 to 499 employees
+Ireland,"Developer, full-stack;Cloud infrastructure engineer;Data or business analyst",53322,"Employed, full-time",10 to 19 employees
+Germany,"Developer, full-stack;Cloud infrastructure engineer;Data or business analyst;Product manager",85315,"Employed, full-time","10,000 or more employees"
+Poland,"Developer, full-stack;Data or business analyst",29136,"Employed, full-time","5,000 to 9,999 employees"
+Spain,"Developer, full-stack;Data or business analyst",29860,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Developer, full-stack;Data or business analyst",42657,"Employed, full-time",20 to 99 employees
+Spain,"Developer, full-stack;Data or business analyst",47990,"Employed, full-time",100 to 499 employees
+Germany,"Developer, full-stack;Data or business analyst",66119,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Developer, full-stack;Data or business analyst",70385,"Employed, full-time",20 to 99 employees
+Denmark,"Developer, full-stack;Data or business analyst",87240,"Employed, full-time","10,000 or more employees"
+Denmark,"Developer, full-stack;Data or business analyst;Product manager",103242,"Employed, full-time",100 to 499 employees
+Denmark,"Developer, full-stack;Data or business analyst;Scientist",49896,"Employed, full-time",20 to 99 employees
+Romania,"Developer, full-stack;Data or business analyst;Senior Executive (C-Suite, VP, etc.);System administrator",10356,"Employed, full-time",20 to 99 employees
+Spain,"Developer, full-stack;Data or business analyst;System administrator",31993,"Employed, full-time",10 to 19 employees
+Spain,"Developer, full-stack;Database administrator;Data or business analyst",34548,"Employed, full-time",100 to 499 employees
+Czechia,"Data scientist or machine learning specialist;Engineer, data;DevOps specialist;Data or business analyst;System administrator",5629,"Employed, full-time","10,000 or more employees"
+Poland,"Developer, full-stack;Database administrator;Data or business analyst",42781,"Employed, full-time","10,000 or more employees"
+Germany,"Developer, full-stack;Database administrator;Data or business analyst",57588,"Employed, full-time","10,000 or more employees"
+Switzerland,"Developer, full-stack;Database administrator;Data or business analyst",89352,"Employed, full-time",100 to 499 employees
+Austria,"Developer, full-stack;Database administrator;Data or business analyst;System administrator",63984,"Employed, full-time",10 to 19 employees
+Germany,"Developer, full-stack;Database administrator;DevOps specialist;Data or business analyst;Designer;System administrator",44796,"Employed, full-time","1,000 to 4,999 employees"
+Austria,"Developer, full-stack;Database administrator;Project manager;Data or business analyst",63986,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Developer, full-stack;Database administrator;Project manager;Data or business analyst",95976,"Employed, full-time",20 to 99 employees
+Germany,"Developer, full-stack;Database administrator;Project manager;Data or business analyst;Designer;System administrator",90647,"Employed, full-time","10,000 or more employees"
+Slovakia,"Developer, full-stack;Developer, back-end;Data or business analyst",39672,"Employed, full-time",20 to 99 employees
+Netherlands,"Developer, full-stack;Developer, back-end;Data or business analyst",57588,"Employed, full-time",20 to 99 employees
+Poland,"Developer, full-stack;Developer, back-end;Data or business analyst",110000,"Employed, full-time",20 to 99 employees
+Germany,"Developer, full-stack;Developer, back-end;Data or business analyst",149301,"Employed, full-time","1,000 to 4,999 employees"
+Poland,"Developer, full-stack;Developer, back-end;Database administrator;Data or business analyst;System administrator",78000,"Employed, full-time",20 to 99 employees
+Luxembourg,"Developer, full-stack;Developer, back-end;Database administrator;Project manager;Data or business analyst;Security professional",57588,"Employed, full-time",100 to 499 employees
+Netherlands,"Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Cloud infrastructure engineer;Data or business analyst",78060,"Employed, full-time",100 to 499 employees
+Italy,"Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Data or business analyst",473496,"Employed, full-time","10,000 or more employees"
+Germany,"Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Cloud infrastructure engineer;Data or business analyst;Security professional",117308,"Employed, full-time",10 to 19 employees
+Italy,"Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Project manager;Data or business analyst",39032,"Employed, full-time",500 to 999 employees
+Slovenia,"Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, embedded applications or devices;Data or business analyst",47352,"Employed, full-time",100 to 499 employees
+Slovenia,"Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;DevOps specialist;Project manager;Data or business analyst",127972,"Employed, full-time;Independent contractor, freelancer, or self-employed",20 to 99 employees
+Poland,"Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Project manager;Data or business analyst;Designer",20808,"Employed, full-time",20 to 99 employees
+France,"Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Project manager;Data or business analyst;Product manager",40956,"Employed, full-time",20 to 99 employees
+Italy,"Developer, full-stack;Developer, back-end;Educator;Developer, embedded applications or devices;Data or business analyst;System administrator",37325,"Employed, full-time","1,000 to 4,999 employees"
+Luxembourg,"Developer, full-stack;Developer, back-end;Engineering manager;Database administrator;Cloud infrastructure engineer;Data or business analyst;Product manager",102378,"Employed, full-time",20 to 99 employees
+Germany,"Developer, full-stack;Developer, back-end;Engineering manager;DevOps specialist;Data or business analyst;System administrator;Security professional",58654,"Employed, full-time",20 to 99 employees
+Italy,"Developer, full-stack;Developer, back-end;Project manager;Data or business analyst",37325,"Employed, full-time",20 to 99 employees
+Lithuania,"Developer, full-stack;Developer, back-end;Project manager;Data or business analyst",53748,"Employed, full-time;Independent contractor, freelancer, or self-employed",20 to 99 employees
+Netherlands,"Developer, full-stack;Developer, desktop or enterprise applications;Cloud infrastructure engineer;Data or business analyst;Product manager",138637,"Employed, full-time","1,000 to 4,999 employees"
+Switzerland,"Developer, full-stack;Developer, desktop or enterprise applications;Database administrator;Data or business analyst",105492,"Employed, full-time",10 to 19 employees
+Germany,"Developer, full-stack;Developer, desktop or enterprise applications;Database administrator;Data or business analyst",127972,"Employed, full-time",10 to 19 employees
+Sweden,"Developer, full-stack;Developer, desktop or enterprise applications;Database administrator;Other (please specify):;Data or business analyst;Senior Executive (C-Suite, VP, etc.);System administrator",56076,"Employed, full-time",20 to 99 employees
+Switzerland,"Developer, full-stack;Developer, desktop or enterprise applications;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",90864,"Employed, full-time","5,000 to 9,999 employees"
+Austria,"Developer, full-stack;Developer, desktop or enterprise applications;Engineering manager;Project manager;Data or business analyst",58654,"Employed, full-time","10,000 or more employees"
+Netherlands,"Developer, full-stack;Developer, desktop or enterprise applications;Project manager;Data or business analyst;Product manager",57588,"Employed, full-time",20 to 99 employees
+Switzerland,"Developer, full-stack;Developer, mobile;Data or business analyst",96180,"Employed, full-time",20 to 99 employees
+Switzerland,"Developer, full-stack;Developer, mobile;Data or business analyst",124103,"Employed, full-time",10 to 19 employees
+Spain,"Developer, full-stack;Developer, mobile;Database administrator;Project manager;Data or business analyst;Designer;Product manager",36259,"Employed, full-time","5,000 to 9,999 employees"
+Switzerland,"Developer, full-stack;Developer, QA or test;Database administrator;Project manager;Data or business analyst;Product manager",124103,"Employed, full-time","5,000 to 9,999 employees"
+Austria,"Developer, full-stack;Developer, QA or test;DevOps specialist;Cloud infrastructure engineer;Data or business analyst;Designer;Product manager",79983,"Employed, full-time","1,000 to 4,999 employees"
+Switzerland,"Developer, full-stack;Developer, QA or test;Project manager;Data or business analyst;Designer;Product manager",112727,"Employed, full-time",100 to 499 employees
+France,"Developer, full-stack;DevOps specialist;Data or business analyst",47990,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Developer, full-stack;DevOps specialist;Data or business analyst",63986,"Employed, full-time","10,000 or more employees"
+Germany,"Developer, full-stack;Educator;Database administrator;Data or business analyst",102372,"Employed, full-time","10,000 or more employees"
+Latvia,"Developer, full-stack;Educator;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",83182,"Employed, full-time","10,000 or more employees"
+Germany,"Developer, full-stack;Educator;DevOps specialist;Data or business analyst;Product manager;Senior Executive (C-Suite, VP, etc.)",86381,"Employed, full-time",20 to 99 employees
+Cyprus,"Developer, full-stack;Engineering manager;DevOps specialist;Project manager;Data or business analyst;Designer;Product manager;Senior Executive (C-Suite, VP, etc.)",191959,"Employed, full-time",100 to 499 employees
+Poland,"Developer, full-stack;Other (please specify):;Data or business analyst;Designer;Product manager",27756,"Employed, full-time",100 to 499 employees
+Germany,"Developer, full-stack;Other (please specify):;Project manager;Data or business analyst",74117,"Employed, full-time",20 to 99 employees
+Serbia,"Developer, full-stack;Project manager;Data or business analyst;Product manager",54480,"Employed, full-time","5,000 to 9,999 employees"
+Netherlands,"Developer, full-stack;Project manager;Data or business analyst;Senior Executive (C-Suite, VP, etc.)",66540,"Employed, full-time;Independent contractor, freelancer, or self-employed",10 to 19 employees
+Poland,"Developer, mobile;Engineering manager;Data or business analyst;Product manager",111000,"Employed, full-time",100 to 499 employees
+Denmark,"Developer, QA or test;Project manager;Data or business analyst;Product manager",68828,"Employed, full-time","5,000 to 9,999 employees"
+Romania,DevOps specialist;Data or business analyst,63804,"Employed, full-time","1,000 to 4,999 employees"
+Greece,Educator;Academic researcher;Data or business analyst,37699,"Employed, full-time","1,000 to 4,999 employees"
+Romania,Educator;Data or business analyst,310608,"Employed, full-time","1,000 to 4,999 employees"
+Portugal,"Engineer, data;Academic researcher;Data or business analyst",23462,"Employed, full-time","10,000 or more employees"
+Netherlands,"Engineer, data;Cloud infrastructure engineer;Data or business analyst",63986,"Employed, full-time",100 to 499 employees
+Spain,"Engineer, data;Data or business analyst",25594,"Employed, full-time",100 to 499 employees
+Netherlands,"Engineer, data;Data or business analyst",34548,"Employed, full-time","5,000 to 9,999 employees"
+Greece,"Engineer, data;Data or business analyst",38392,"Employed, full-time",500 to 999 employees
+Spain,"Engineer, data;Data or business analyst",41058,"Employed, full-time",100 to 499 employees
+Romania,"Engineer, data;Data or business analyst",46596,"Employed, full-time;Independent contractor, freelancer, or self-employed","10,000 or more employees"
+Italy,"Engineer, data;Data or business analyst",53322,"Employed, full-time",20 to 99 employees
+France,"Engineer, data;Data or business analyst",53692,"Employed, full-time","10,000 or more employees"
+Spain,"Engineer, data;Data or business analyst",60787,"Employed, full-time",20 to 99 employees
+Germany,"Engineer, data;Data or business analyst",79983,"Employed, full-time",500 to 999 employees
+Italy,"Engineer, data;Database administrator;Data or business analyst",33060,"Employed, full-time",20 to 99 employees
+Netherlands,"Engineer, data;Database administrator;Data or business analyst",90647,"Employed, full-time",100 to 499 employees
+Austria,"Engineer, data;Database administrator;DevOps specialist;Data or business analyst",95979,"Employed, full-time",20 to 99 employees
+Sweden,"Engineer, data;Developer, back-end;Academic researcher;Data or business analyst",60948,"Employed, full-time",100 to 499 employees
+Italy,"Engineer, data;Developer, back-end;Data or business analyst",28261,"Employed, full-time","10,000 or more employees"
+Greece,"Engineer, data;Developer, back-end;Data or business analyst",28261,"Employed, full-time;Independent contractor, freelancer, or self-employed",100 to 499 employees
+France,"Engineer, data;Developer, back-end;Data or business analyst",42657,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Engineer, data;Developer, back-end;Data or business analyst",58872,"Employed, full-time",10 to 19 employees
+Poland,"Engineer, data;Developer, back-end;Database administrator;Cloud infrastructure engineer;Data or business analyst",83256,"Employed, full-time;Independent contractor, freelancer, or self-employed",500 to 999 employees
+Spain,"Engineer, data;Developer, back-end;Database administrator;Data or business analyst",58654,"Employed, full-time","10,000 or more employees"
+Germany,"Engineer, data;Developer, back-end;Database administrator;Data or business analyst",79983,"Employed, full-time",100 to 499 employees
+Czechia,Data scientist or machine learning specialist;Database administrator;Academic researcher;Data or business analyst,31176,"Employed, full-time","1,000 to 4,999 employees"
+Slovenia,"Engineer, data;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Data or business analyst",38388,"Employed, full-time;Independent contractor, freelancer, or self-employed",500 to 999 employees
+Germany,"Engineer, data;Developer, back-end;Developer, desktop or enterprise applications;Database administrator;Data or business analyst;Product manager",77850,"Employed, full-time","5,000 to 9,999 employees"
+Norway,"Engineer, data;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Database administrator;DevOps specialist;Data or business analyst",88150,"Employed, full-time","5,000 to 9,999 employees"
+Poland,"Engineer, data;Developer, back-end;Developer, QA or test;Data or business analyst",30528,"Employed, full-time",100 to 499 employees
+Finland,"Engineer, data;Developer, back-end;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",58872,"Employed, full-time","5,000 to 9,999 employees"
+Netherlands,"Engineer, data;Developer, back-end;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",79983,"Employed, full-time","10,000 or more employees"
+France,"Engineer, data;Developer, back-end;DevOps specialist;Data or business analyst",115176,"Employed, full-time",500 to 999 employees
+Germany,"Engineer, data;Developer, back-end;Project manager;Data or business analyst",106644,"Employed, full-time","10,000 or more employees"
+Switzerland,"Engineer, data;Developer, back-end;Project manager;Data or business analyst",206839,"Employed, full-time",20 to 99 employees
+France,"Engineer, data;Developer, desktop or enterprise applications;Data or business analyst",23462,"Employed, full-time","5,000 to 9,999 employees"
+Denmark,"Engineer, data;Developer, desktop or enterprise applications;Data or business analyst",79152,"Employed, full-time",500 to 999 employees
+France,"Engineer, data;Developer, desktop or enterprise applications;Data or business analyst",390312,"Employed, full-time","10,000 or more employees"
+Germany,"Engineer, data;Developer, desktop or enterprise applications;Data or business analyst;Product manager",38392,"Employed, full-time",500 to 999 employees
+Norway,"Engineer, data;Developer, desktop or enterprise applications;Data or business analyst;Product manager",145188,"Employed, full-time",100 to 499 employees
+Greece,"Engineer, data;Developer, desktop or enterprise applications;Database administrator;Data or business analyst",17916,"Employed, full-time",100 to 499 employees
+Bulgaria,"Engineer, data;Developer, desktop or enterprise applications;Database administrator;Project manager;Data or business analyst",34020,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Engineer, data;Developer, embedded applications or devices;Project manager;Data or business analyst;System administrator",69318,"Employed, full-time",100 to 499 employees
+Spain,"Engineer, data;Developer, full-stack;Data or business analyst",53322,"Employed, full-time;Independent contractor, freelancer, or self-employed","10,000 or more employees"
+Switzerland,"Engineer, data;Developer, full-stack;Data or business analyst",118932,"Employed, full-time",10 to 19 employees
+Poland,"Engineer, data;Developer, full-stack;Database administrator;Data or business analyst",22200,"Employed, full-time",20 to 99 employees
+Netherlands,"Engineer, data;Developer, full-stack;Developer, back-end;Data or business analyst;System administrator;Security professional",159966,"Employed, full-time",20 to 99 employees
+Germany,"Engineer, data;Developer, full-stack;Developer, back-end;Database administrator;Project manager;Data or business analyst",63984,"Employed, full-time",20 to 99 employees
+Netherlands,"Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Developer, mobile;Engineering manager;Database administrator;DevOps specialist;Cloud infrastructure engineer;Data or business analyst;Scientist;System administrator;Security professional",92652,"Employed, full-time",20 to 99 employees
+Netherlands,"Engineer, data;Developer, full-stack;Developer, back-end;DevOps specialist;Data or business analyst",93846,"Employed, full-time",20 to 99 employees
+Poland,"Engineer, data;Developer, full-stack;Developer, desktop or enterprise applications;Developer, embedded applications or devices;Data or business analyst",33300,"Employed, full-time","1,000 to 4,999 employees"
+Switzerland,"Engineer, data;Developer, full-stack;Project manager;Data or business analyst",124103,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Engineer, data;Developer, full-stack;Project manager;Data or business analyst;System administrator",76783,"Employed, full-time","1,000 to 4,999 employees"
+Germany,"Engineer, data;Developer, QA or test;Data or business analyst",67186,"Employed, full-time",20 to 99 employees
+Czechia,"Developer, front-end;Engineer, data;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Developer, mobile;Database administrator;Data or business analyst;Designer",32478,"Employed, full-time","1,000 to 4,999 employees"
+Poland,"Engineer, data;DevOps specialist;Cloud infrastructure engineer;Data or business analyst",33300,"Employed, full-time","5,000 to 9,999 employees"
+Switzerland,"Engineer, data;Engineer, site reliability;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Academic researcher;Data or business analyst;System administrator;Security professional",155129,"Employed, full-time","10,000 or more employees"
+Lithuania,"Engineer, data;Engineer, site reliability;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Database administrator;Academic researcher;DevOps specialist;Other (please specify):;Cloud infrastructure engineer;Data or business analyst;Designer;System administrator;Security professional",79983,"Employed, full-time","1,000 to 4,999 employees"
+Croatia,"Engineer, data;Engineer, site reliability;Developer, back-end;Educator;Engineering manager;Database administrator;Data or business analyst;Designer",42504,"Employed, full-time;Independent contractor, freelancer, or self-employed",100 to 499 employees
+Hungary,"Engineer, data;Engineer, site reliability;Developer, full-stack;Developer, back-end;Developer, desktop or enterprise applications;Developer, QA or test;Educator;Database administrator;Data or business analyst;Designer;System administrator;Security professional",30132,"Employed, full-time",10 to 19 employees
+Finland,"Engineer, data;Engineer, site reliability;DevOps specialist;Cloud infrastructure engineer;Data or business analyst;System administrator",58872,"Employed, full-time","5,000 to 9,999 employees"
+Netherlands,"Engineer, site reliability;Developer, back-end;Database administrator;Cloud infrastructure engineer;Data or business analyst",53322,"Employed, full-time",500 to 999 employees
+Sweden,"Engineer, site reliability;Developer, back-end;Engineering manager;DevOps specialist;Data or business analyst;System administrator",73140,"Employed, full-time",100 to 499 employees
+Romania,"Engineer, site reliability;Developer, full-stack;Developer, back-end;Database administrator;Cloud infrastructure engineer;Data or business analyst;System administrator;Security professional",44796,"Employed, full-time","1,000 to 4,999 employees"
+Malta,"Engineer, site reliability;DevOps specialist;Other (please specify):;Cloud infrastructure engineer;Data or business analyst",90647,"Employed, full-time","1,000 to 4,999 employees"
+Germany,Engineering manager;Cloud infrastructure engineer;Data or business analyst,82116,"Employed, full-time","10,000 or more employees"
+Spain,"Engineering manager;Data or business analyst;Product manager;Senior Executive (C-Suite, VP, etc.);Blockchain",74651,"Employed, full-time","10,000 or more employees"
+Greece,Other (please specify):;Data or business analyst,11256,"Employed, full-time",20 to 99 employees
+Poland,Other (please specify):;Data or business analyst,24281,"Employed, full-time","5,000 to 9,999 employees"
+Lithuania,Other (please specify):;Data or business analyst,28152,"Employed, full-time",20 to 99 employees
+Denmark,Other (please specify):;Data or business analyst,82368,"Employed, full-time","10,000 or more employees"
+Finland,Project manager;Data or business analyst,63984,"Employed, full-time","10,000 or more employees"
+Germany,Project manager;Data or business analyst,63986,"Employed, full-time",100 to 499 employees
+Germany,Project manager;Data or business analyst,83184,"Employed, full-time","10,000 or more employees"
+Germany,Project manager;Data or business analyst;Product manager,76783,"Employed, full-time",500 to 999 employees
+Germany,Project manager;Data or business analyst;Product manager,86112,"Employed, full-time","1,000 to 4,999 employees"
+France,Student;Data or business analyst,26880,"Employed, full-time",20 to 99 employees
