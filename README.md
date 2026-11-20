@@ -31,13 +31,13 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 * DuckDB
 * DBeaver
 
-⚠️## License
+## License
 
-- **Eurostat:** reuse is authorised with attribution. Source: Eurostat, [dataset code], [link], accessed [date]. The data was filtered to selected countries and years.
-- **Stack Overflow Developer Survey 2025:** licensed under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). © Stack Exchange, Inc. The file in the data folder is a reduced version (selected columns and countries) and is shared under the same license.
+- **Eurostat:** reuse is authorised with attribution. Source: Eurostat, datasets earn_ses22_49, isoc_sks_itspt and educ_uoe_grad02, accessed 20 November 2026. The data was filtered to selected countries and year (2022).
+- **Stack Overflow Developer Survey 2022:** licensed under the ODbL 1.0, © Stack Exchange Inc. The file in the raw folder is a reduced extract (data or business analysts with a valid salary, 1,940 responses), shared under the same license. Original data: github.com/StackExchange/Survey, archive/2022.
 
 
-## Data Dictionary
+⚠️## Data Dictionary
 
 <details>
 <summary>Table: [table_name]</summary>
@@ -75,10 +75,13 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 
 ## Limitations
 
-* [Sample size, e.g., the Stack Overflow survey is self-selected, not a random sample]
-* [Salary data from Eurostat is not specific to ICT roles]
-* [Reference year differences between sources]
-* [Countries excluded and why]
+* The Stack Overflow survey is self-selected, not a random sample, and salaries are self-reported.
+* Eurostat salaries cover the whole Information and Communication sector (NACE J), not data analysts specifically.
+* Eurostat earnings data (SES) is only published every four years, so all sources are aligned to 2022.
+* Eurostat earnings only cover companies with 10 or more employees, which leaves out microenterprises and many startups. The Stack Overflow data was filtered to the same size range for consistency.
+* The Stack Overflow extract excludes analysts who did not report a salary.
+* Only countries with at least [N] Stack Overflow responses were compared, so smaller countries are excluded.
+* Countries not covered: [list, and why].
 
 ## Author
 
