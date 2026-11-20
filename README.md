@@ -14,7 +14,7 @@ To run this project on your machine you need DuckDB and an SQL editor such as DB
 2. ⚠️Import the CSV files from the [data](https://github.com/O_TEU_USER/NOME_DO_REPO/tree/main/data) folder into tables.
 3. ⚠️Run the queries in the [sql](https://github.com/O_TEU_USER/NOME_DO_REPO/tree/main/sql) folder in numerical order.
 
-⚠️## Schema Diagram
+## Schema Diagram
 
 ⚠️ ![Schema Diagram](https://github.com/avishek09/Music-Store-Analysis/assets/75924699/993e1d5d-0ae0-4034-9e20-202a2916c84c)
 
