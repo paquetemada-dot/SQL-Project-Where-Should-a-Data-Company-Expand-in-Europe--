@@ -49,7 +49,7 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 </details>
 
 ## Data Cleaning
-All sources were reduced to 2022 and to European countries present in every dataset. Full log: [docs/Data_Cleaning](docs/data_cleaning.md).
+All sources were reduced to 2022 and to European countries present in every dataset. Full log:[docs/data_cleaning.md](docs/data_cleaning.md)
 
 **Stack Overflow (data or business analysts)**
 - Kept only full-time employees at organisations with 10 or more employees, to match the Eurostat scope. [X rows removed]
