@@ -49,17 +49,26 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 
 ## Data Dictionary
 
-<details>
-<summary>Table: [table_name]</summary>
+All data refers to 2022. Empty cells mean the country has no value in the source.
 
-| File | Description | Unit | Period | Gross / net |
-|---|---|---|---|---|
-| so_2022_analysts_extract.csv | Stack Overflow responses from data or business analysts | USD per year (salary_usd) | Annual | Self-reported, before tax |
-| earn_ses22_49 | Mean annual earnings in the Information and Communication sector (NACE J), companies with 10+ employees | Euro | Annual | Gross |
-| isoc_sks_itspt | Employed ICT specialists | % of total employment (main) and thousand persons | Annual | Not applicable |
-| educ_uoe_grad02 | Tertiary graduates, total and in ICT (ISCED-F 06) | Number of graduates | Annual | Not applicable |
-
-</details>
+| Table | Column | Description |
+|---|---|---|
+| so_analysts | country | Country of residence, named as in Eurostat |
+| so_analysts | dev_type | Self-reported roles, separated by ";". Every row includes "Data or business analyst" |
+| so_analysts | salary_usd | Annual compensation in USD, self-reported, before tax |
+| so_analysts | employment | Employment status (full-time, alone or together with freelance) |
+| so_analysts | org_size | Number of employees at the respondent's organisation (10 or more) |
+| earnings | country | Country name |
+| earnings | salary_eur | Mean annual gross earnings in the Information and Communication sector (NACE J), companies with 10+ employees, in euros |
+| ict_specialists | country | Country name |
+| ict_specialists | ict_specialists_thousand | Employed ICT specialists, in thousand persons |
+| ict_specialists | ict_specialists_pct | Employed ICT specialists, as % of total employment |
+| graduates | country | Country name |
+| graduates | graduates_total | Tertiary graduates (levels 5 to 8), all fields of education |
+| graduates | graduates_ict | Tertiary graduates in ICT (ISCED-F 06) |
+| eu_reference | metric | Name of the EU-27 benchmark |
+| eu_reference | value | EU-27 value for that metric |
+| eu_reference | source | Eurostat dataset the value comes from |
 
 ## Data Cleaning
 
