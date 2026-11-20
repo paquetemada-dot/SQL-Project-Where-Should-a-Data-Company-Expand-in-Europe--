@@ -101,11 +101,10 @@ All sources were reduced to 2022 and to European countries present in every data
 ## Limitations
 
 * The Stack Overflow survey is self-selected, not a random sample. Salaries are self-reported, and analysts who did not report a salary are excluded.
-* Eurostat salaries cover the whole Information and Communication sector (NACE J), not data analysts specifically, and only companies with 10 or more employees, which leaves out microenterprises and many startups.
-* Eurostat earnings data (SES) is only published every four years, so all sources are aligned to 2022.
-* Salaries are not adjusted for cost of living, and Stack Overflow (USD) and Eurostat (euros) use different currencies. [Add the 2022 exchange rate if both are compared.]
-* Only countries with at least [N] Stack Overflow responses were compared, so smaller countries are excluded. Countries not covered: Albania (no ICT specialists data), Turkey (no earnings data), Liechtenstein (only in the graduates data), and the United Kingdom, Montenegro and Georgia (no values in the Eurostat files).
-* The "above average" criteria use the official EU-27 figures from Eurostat, which are weighted by size. The median salary is calculated across [the N countries in the final comparison], with each country counting equally.
+* Eurostat salaries, ICT specialists and ICT graduates cover the whole ICT field, not data analysts specifically. Salaries also cover only companies with 10 or more employees, which leaves out microenterprises and many startups.
+* The analysis is a 2022 snapshot, because Eurostat earnings data is only published every four years. Shares (% of employment, % of graduates) show the weight of ICT in a country, not the size of its market.
+* Salaries are in euros and are not adjusted for cost of living. [If Stack Overflow salaries (USD) are compared with Eurostat, add the exchange rate used.]
+* Only countries with at least [N] Stack Overflow responses were compared, so smaller countries are excluded. The full list of countries not covered is in the Data Cleaning section.
 
 ## Author
 
