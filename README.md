@@ -112,3 +112,5 @@ All sources were reduced to 2022 and to European countries present in every data
 ## Author
 
 Madalena Pacheco | [LinkedIn](LINK)
+
+Personal project using public data. Not affiliated with or endorsed by any employer.
