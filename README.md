@@ -100,14 +100,12 @@ All sources were reduced to 2022 and to European countries present in every data
 
 ## Limitations
 
-* The Stack Overflow survey is self-selected, not a random sample, and salaries are self-reported.
-* Eurostat salaries cover the whole Information and Communication sector (NACE J), not data analysts specifically.
+* The Stack Overflow survey is self-selected, not a random sample. Salaries are self-reported, and analysts who did not report a salary are excluded.
+* Eurostat salaries cover the whole Information and Communication sector (NACE J), not data analysts specifically, and only companies with 10 or more employees, which leaves out microenterprises and many startups.
 * Eurostat earnings data (SES) is only published every four years, so all sources are aligned to 2022.
-* Eurostat earnings only cover companies with 10 or more employees, which leaves out microenterprises and many startups. The Stack Overflow data was filtered to the same size range for consistency.
-* The Stack Overflow extract excludes analysts who did not report a salary.
-* Only countries with at least [N] Stack Overflow responses were compared, so smaller countries are excluded.
-* The European median salary is calculated across (the N countries in the final comparison/the 37 countries in the Eurostat earnings file, excluding the EU-27 and euro area aggregates). Each country counts equally, with no weighting by size, so small countries influence the median as much as large ones.
-* Countries not covered: [list, and why].
+* Salaries are not adjusted for cost of living, and Stack Overflow (USD) and Eurostat (euros) use different currencies. [Add the 2022 exchange rate if both are compared.]
+* Only countries with at least [N] Stack Overflow responses were compared, so smaller countries are excluded. Countries not covered: Albania (no ICT specialists data), Turkey (no earnings data), Liechtenstein (only in the graduates data), and the United Kingdom, Montenegro and Georgia (no values in the Eurostat files).
+* The "above average" criteria use the official EU-27 figures from Eurostat, which are weighted by size. The median salary is calculated across [the N countries in the final comparison], with each country counting equally.
 
 ## Author
 
