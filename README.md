@@ -37,7 +37,7 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 - **Stack Overflow Developer Survey 2022:** licensed under the ODbL 1.0, © Stack Exchange Inc. The file in the raw folder is a reduced extract (data or business analysts with a valid salary, 1,940 responses), shared under the same license. Original data: github.com/StackExchange/Survey, archive/2022.
 
 
-⚠️## Data Dictionary
+## Data Dictionary
 
 <details>
 <summary>Table: [table_name]</summary>
