@@ -85,6 +85,4 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 
 ## Author
 
-[Madalena Pacheco], [data-oriented marketing professional / MSc in Data-Driven Marketing (NOVA IMS)] based in Lisbon.
-[2+ years in consulting, turning complex data into decision-ready insights].
-[Looking for Marketing Analyst or Data Analyst roles] . [LinkedIn](LINK)
+Madalena Pacheco . [LinkedIn](LINK)
