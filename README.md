@@ -1,4 +1,4 @@
-# SQL Project: Data and tech market in Europe
+# SQL Project: Where Should a Data Company Expand in Europe?
 
 ## Description
 
