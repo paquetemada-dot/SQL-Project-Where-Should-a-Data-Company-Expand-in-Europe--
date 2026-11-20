@@ -2,9 +2,9 @@
 
 ## Description
 
-A tech company wants to expand into a new European country but has no simple way to compare where to open. This project shortlists countries that pass three tests at once, using 2022 data: an ICT specialist share and an ICT graduate share above the EU average, and a salary within ±10% of the European median. The aim is to narrow Europe down to a few markets worth deeper research.
+A tech company wants to expand into a new European country but has no simple way to compare where to open. This project shortlists the countries that pass three tests at once, using 2022 data: a share of ICT specialists and a share of ICT graduates above the EU average, and a salary within ±10% of the European median.
 
-I joined three Eurostat datasets by country and used the Stack Overflow Developer Survey 2022 to look at data analyst salaries. [Add one sentence on what you chose not to do and why.]
+The comparison uses three Eurostat datasets joined by country. Stack Overflow Developer Survey 2022 data on data analyst salaries is used as a complement, not as a test, because only 6 countries have 20 or more responses. Salaries are not adjusted for cost of living.
 
 ## Installation
 
