@@ -44,9 +44,12 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 <details>
 <summary>Table: [table_name]</summary>
 
-| Column | Description | Unit |
-|---|---|---|
-| [column] | [what it means] | [unit] |
+| File | Description | Unit | Period | Gross / net |
+|---|---|---|---|---|
+| so_2022_analysts_extract.csv | Stack Overflow responses from data or business analysts | USD per year (salary_usd) | Annual | Self-reported, before tax |
+| earn_ses22_49 | Mean annual earnings in the Information and Communication sector (NACE J), companies with 10+ employees | Euro | Annual | Gross |
+| isoc_sks_itspt | Employed ICT specialists | % of total employment (main) and thousand persons | Annual | Not applicable |
+| educ_uoe_grad02 | Tertiary graduates, total and in ICT (ISCED-F 06) | Number of graduates | Annual | Not applicable |
 
 </details>
 
