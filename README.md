@@ -91,7 +91,7 @@ All sources were reduced to 2022 and to the European countries present in every 
 
 ## Business Questions
 
-# How I defined a "good" country
+### How I defined a "good" country
 
 The goal was to find countries where a company could build a team of ICT professionals, and where those professionals are in demand because the market is balanced. A country passes only if it meets all three tests:
 
@@ -109,7 +109,7 @@ The goal was to find countries where a company could build a team of ICT profess
 
 **Why ±10%**
 
-I used a ±10% band to leave room for adjustment. [Your sentence: what would a band that is too narrow or too wide do to the results?] Query 2 tests this choice by widening the band to ±15%.
+I used a ±10% band to leave room for adjustment. [Your sentence: what would
 
 ### Question 1
 
