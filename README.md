@@ -93,6 +93,26 @@ All sources were reduced to 2022 and to the European countries present in every 
 
 ### Question 1
 
+## How I defined a "good" country
+
+The goal was to find countries where a company could build a team of ICT professionals, and where those professionals are in demand because the market is balanced. A country passes only if it meets all three tests:
+
+| # | Test | Metric | Threshold |
+|---|------|--------|-----------|
+| 1 | Talent pool | ICT specialists as a share of total employment (`ict_specialists_pct`) | Above the EU-27 figure of 4.6% (stored in `eu_reference`) |
+| 2 | Pipeline | ICT graduates as a share of all graduates (`graduates_ict / graduates_total`) | Above the EU-27 figure, 193,682 / 4,260,058 (stored in `eu_reference`) |
+| 3 | Cost | Average annual ICT salary (`salary_eur`) | Within ±10% of the median across the 33 countries |
+
+**Why these thresholds**
+
+- **Talent pool:** a share above the EU-27 figure means there is a workforce available to hire from.
+- **Pipeline:** [Your sentence: why does future supply matter?]
+- **Cost:** [Your sentence: why does a salary close to the median signal a balanced market?]
+
+**Why ±10%**
+
+I used a ±10% band to leave room for adjustment. [Your sentence: what would a band that is too narrow or too wide do to the results?] Query 2 tests this choice by widening the band to ±15%.
+
 **[Write the question in one sentence.]**
 
 **Result:** [table or chart]
