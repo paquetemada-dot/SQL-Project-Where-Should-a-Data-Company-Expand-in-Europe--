@@ -98,7 +98,7 @@ The goal was to find countries where a company could build a team of ICT profess
 | # | Test | Metric | Threshold |
 |---|------|--------|-----------|
 | 1 | Talent pool | ICT specialists as a share of total employment (`ict_specialists_pct`) | Above the EU-27 figure of 4.6% (stored in `eu_reference`) |
-| 2 | Pipeline | ICT graduates as a share of all graduates (`graduates_ict / graduates_total`) | Above the EU-27 figure, 193,682 / 4,260,058 (stored in `eu_reference`) |
+| 2 | Pipeline | ICT graduates as a share of all graduates (`graduates_ict / graduates_total`) | Above the EU-27 figure of about 4.5% (193,682 / 4,260,058, stored in eu_reference) |
 | 3 | Cost | Average annual ICT salary (`salary_eur`) | Within ±10% of the median across the 33 countries |
 
 **Why these thresholds**
