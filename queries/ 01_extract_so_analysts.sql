@@ -1,4 +1,3 @@
--- 01_extract_so_analysts.sql
 -- Extracts data or business analysts with a valid salary from the Stack Overflow 2022 survey.
 -- "file" is the original results.csv imported into DuckDB.
 
