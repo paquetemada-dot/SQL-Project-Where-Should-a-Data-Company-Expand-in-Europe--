@@ -2,7 +2,7 @@
 
 ## Description
 
-A tech company wants to expand into a new European country but has no simple way to compare where to open. This project shortlists the countries that pass three tests at once, using 2022 data: a share of ICT specialists and a share of ICT graduates above the EU average, and a salary within ±10% of the European median.
+A tech company wants to expand into a new European country but has no simple way to compare where to open. This project shortlists the countries that pass three tests at once, using 2022 data: a share of ICT specialists and a share of ICT graduates above the EU average, and a salary at most 10% above the European median, so the company stays competitive without overpaying.
 
 The comparison uses three Eurostat datasets joined by country. Stack Overflow Developer Survey 2022 data on data analyst salaries is used as a complement, not as a test, because only 6 countries have 20 or more responses. Salaries are not adjusted for cost of living.
 
@@ -99,17 +99,17 @@ The goal was to find countries where a company could build a team of ICT profess
 |---|------|--------|-----------|
 | 1 | Talent pool | ICT specialists as a share of total employment (`ict_specialists_pct`) | Above the EU-27 figure of 4.6% (stored in `eu_reference`) |
 | 2 | Pipeline | ICT graduates as a share of all graduates (`graduates_ict / graduates_total`) | Above the EU-27 figure of about 4.5% (193,682 / 4,260,058, stored in eu_reference) |
-| 3 | Cost | Average annual ICT salary (`salary_eur`) | Within ±10% of the median across the 33 countries |
+| 3 | Cost | Average annual ICT salary (`salary_eur`) | At most 10% above the median of the 33 country figures |
 
 **Why these thresholds**
 
 - **Talent pool:** a share above the EU-27 figure means there is a workforce available to hire from.
 - **Pipeline:** [Your sentence: why does future supply matter?]
-- **Cost:** [Your sentence: why does a salary close to the median signal a balanced market?]
+- **Cost:** [Your sentence: why does a +10% cap keep the company competitive without overpaying?]
 
-**Why ±10%**
+**Why a +10% cap**
 
-I used a ±10% band to leave room for adjustment. [Your sentence: what would
+[Your sentence: why 10% and not another value?]
 
 ### Question 1
 
@@ -139,8 +139,9 @@ I used a ±10% band to leave room for adjustment. [Your sentence: what would
 * The Stack Overflow survey is self-selected, not a random sample. Salaries are self-reported, and analysts who did not report a salary are excluded.
 * Eurostat salaries, ICT specialists and ICT graduates cover the whole ICT field, not data analysts specifically. Salaries also cover only companies with 10 or more employees, which leaves out microenterprises and many startups.
 * The analysis is a 2022 snapshot, because Eurostat earnings data is only published every four years. Shares (% of employment, % of graduates) show the weight of ICT in a country, not the size of its market.
-* Salaries are in euros and are not adjusted for cost of living. [If Stack Overflow salaries (USD) are compared with Eurostat, add the exchange rate used.]
-* Only countries with at least [N] Stack Overflow responses were compared, so smaller countries are excluded. The full list of countries not covered is in the Data Cleaning section.
+* Salaries are in euros and are not adjusted for cost of living. [State the USD to EUR exchange rate and its source here.]
+* Only countries with at least 20 Stack Overflow responses were compared, so smaller countries are excluded. The full list of countries not covered is in the Data Cleaning section.
+* Countries with very low salaries also pass the cost test. This may reflect a less mature ICT market, not an advantage.
 
 ## Author
 
