@@ -10,18 +10,18 @@ WITH tests AS (
            (SELECT value FROM eu_reference WHERE metric = 'graduates_ict')
                / (SELECT value FROM eu_reference WHERE metric = 'graduates_total') * 100 AS pipeline_limit,
            (SELECT MEDIAN(salary_eur) FROM earnings) * 1.1 AS cost_limit,
-           -- Test 1 (Talent): ICT specialists share vs EU-27 benchmark from eu_reference
+           -- Test 1 (Talent): ICT specialists share vs. EU-27 benchmark from eu_reference
            CASE WHEN ict_specialists_pct >=
                 (SELECT value FROM eu_reference WHERE metric = 'ict_specialists_pct')
                 THEN 'Continues' ELSE 'Does not continue'
            END AS ict_specialist_pct_continue,
-           -- Test 2 (Pipeline): ICT graduates share vs EU-27 share (graduates_ict / graduates_total)
+           -- Test 2 (Pipeline): ICT graduates share vs. EU-27 share (graduates_ict / graduates_total)
            CASE WHEN graduates_ict / graduates_total * 100 >=
                 (SELECT value FROM eu_reference WHERE metric = 'graduates_ict')
                 / (SELECT value FROM eu_reference WHERE metric = 'graduates_total') * 100
                 THEN 'Continues' ELSE 'Does not continue'
            END AS graduates_ict_continue,
-           -- Test 3 (Cost): salary at most 10% above the median of all countries
+           -- Test 3 (Cost): Salary at most 10% above the median of all countries
            CASE WHEN salary_eur <= (SELECT MEDIAN(salary_eur) FROM earnings) * 1.1
                 THEN 'Continues' ELSE 'Does not continue'
            END AS salary_eur_continue
@@ -40,7 +40,7 @@ distances AS (
            ROUND((ict_specialists_pct - talent_limit) / talent_limit * 100, 1) AS talent_gap_pct,
            ROUND((ict_grad_pct - pipeline_limit) / pipeline_limit * 100, 1) AS pipeline_gap_pct,
            -- For cost, being below the limit is good, so the subtraction is reversed
-           ROUND((cost_limit - salary_eur) / cost_limit * 100, 1) AS cost_gap_pct
+           ROUND((cost_limit - salary_eur) / cost_limit * 100, 1) AS cost_gap_apct
     FROM tests
 )
 -- Step 3: Rank by tests passed, tie-break by the least bad gap (the worst of the three gaps)
