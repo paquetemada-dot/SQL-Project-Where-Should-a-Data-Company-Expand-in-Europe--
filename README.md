@@ -48,7 +48,9 @@ To run this project on your machine you need DuckDB and an SQL editor such as DB
 
 ## Data Dictionary
 
-All data refers to 2022. Empty cells mean the country has no value in the source.
+All data refers to 2022. Empty cells mean the country has no value in the source. This only happens in `ict_specialists` and `graduates`, for the United Kingdom, Montenegro and Georgia.
+
+### Source tables
 
 | Table | Column | Description |
 |---|---|---|
@@ -56,18 +58,37 @@ All data refers to 2022. Empty cells mean the country has no value in the source
 | so_analysts | dev_type | Self-reported roles, separated by ";". Every row includes "Data or business analyst" |
 | so_analysts | salary_usd | Annual compensation in USD, self-reported, before tax |
 | so_analysts | employment | Employment status (full-time, alone or together with freelance) |
-| so_analysts | org_size | Number of employees at the respondent's organisation (10 or more) |
+| so_analysts | org_size | Size band of the respondent's organisation, as text (e.g., "20 to 99 employees"). The smallest band is 10 to 19 |
 | earnings | country | Country name |
 | earnings | salary_eur | Mean annual gross earnings in the Information and Communication sector (NACE J), companies with 10+ employees, in euros |
 | ict_specialists | country | Country name |
 | ict_specialists | ict_specialists_thousand | Employed ICT specialists, in thousand persons |
 | ict_specialists | ict_specialists_pct | Employed ICT specialists, as % of total employment |
 | graduates | country | Country name |
-| graduates | graduates_total | Tertiary graduates (levels 5 to 8), all fields of education |
-| graduates | graduates_ict | Tertiary graduates in ICT (ISCED-F 06) |
-| eu_reference | metric | Name of the EU-27 benchmark |
-| eu_reference | value | EU-27 value for that metric |
+| graduates | graduates_total | Tertiary graduates (levels 5 to 8), all fields of education, in persons |
+| graduates | graduates_ict | Tertiary graduates in ICT (ISCED-F 06), in persons |
+| eu_reference | metric | Name of the EU-27 benchmark: `ict_specialists_pct`, `ict_specialists_thousand`, `graduates_total` or `graduates_ict` |
+| eu_reference | value | EU-27 value for that metric. `ict_specialists_thousand` is stored for reference but not used in the queries |
 | eu_reference | source | Eurostat dataset the value comes from |
+
+### Calculated columns (query outputs, not stored in the tables)
+
+| Query | Column | Description |
+|---|---|---|
+| Question 1 | ict_grad_pct | ICT graduates as % of all graduates: `graduates_ict / graduates_total * 100`, rounded to 2 decimals |
+| Question 1 | ict_specialist_pct_continue | Test 1 (Talent): "Continues" if `ict_specialists_pct` is at or above the EU-27 figure, otherwise "Does not continue" |
+| Question 1 | graduates_ict_continue | Test 2 (Pipeline): "Continues" if `ict_grad_pct` is at or above the EU-27 share, otherwise "Does not continue" |
+| Question 1 | salary_eur_continue | Test 3 (Cost): "Continues" if `salary_eur` is at most 10% above the median of all countries, otherwise "Does not continue" |
+| Question 1 | passes_all | "Passes all three" if all three tests are met, otherwise "Fails" |
+| Question 2 | talent_limit, pipeline_limit, cost_limit | Limit used for each test: the EU-27 specialists share, the EU-27 graduates share, and the median salary plus 10% |
+| Question 2 | tests_passed | Number of tests passed, from 0 to 3 |
+| Question 2 | talent_gap_pct, pipeline_gap_pct, cost_gap_pct | Distance to each limit as % of the limit. Positive means the country passes with room, negative means it fails. For cost the sign is reversed, because a lower salary is better |
+| Question 2 | closeness_rank | Rank by tests passed, with ties broken by the worst of the three gaps |
+| Question 3 | responses, responses_all, responses_seg | Number of Stack Overflow responses in the country (all analysts, or the data professionals segment) |
+| Question 3 | so_median_eur, median_all, median_seg | Median Stack Overflow salary in EUR (USD divided by 1.0530), for all analysts or for the segment |
+| Question 3 | eurostat_eur | Eurostat `salary_eur`, shown next to the Stack Overflow median |
+| Question 3 | gap_pct | Stack Overflow median minus Eurostat salary, as % of the Eurostat salary. Negative means Stack Overflow is lower |
+| Question 3 | rank_all, rank_seg | Rank of the country by median salary, for all analysts or for the segment |
 
 ## Data Cleaning
 
