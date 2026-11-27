@@ -433,6 +433,6 @@ ORDER BY rank_seg;
 
 ## Author
 
-Madalena Pacheco | [LinkedIn](LINK)
+Madalena Pacheco | [LinkedIn](www.linkedin.com/in/madalenapacheco18)
 
 Personal project using public data. Not affiliated with or endorsed by any employer.
