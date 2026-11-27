@@ -113,23 +113,38 @@ The goal was to find countries where a company could build a team of ICT profess
 
 ### Question 1
 
-**[Write the question in one sentence.]**
+**Question:** Which countries pass all three tests: talent pool, pipeline and cost?
 
-**Result:** [table or chart]
+**Hypothesis:** At least 5 countries would pass all three tests.
 
-**Insight:** [one sentence on what the numbers say]
+**Result:** Only 2 of the 33 countries pass all three tests: Estonia and Malta.
+
+| Country | ICT specialists (% of employment) | ICT graduates (% of graduates) | Average ICT salary (EUR) |
+|---|---|---|---|
+| Estonia | 6.6 | 9.59 | 39,170 |
+| Malta | 5.0 | 5.76 | 39,711 |
+
+Benchmarks used: EU-27 specialists share of 4.6%, EU-27 graduates share of about 4.55%, and a salary cap of 46,479 EUR (the median of 42,254 EUR plus 10%).
+
+The other 31 countries fail for different reasons:
+- 8 pass talent and pipeline but fail only on cost: Austria, Denmark, Finland, Germany, Ireland, Luxembourg, Norway and Sweden.
+- 13 pass pipeline and cost but fail only on talent, for example Bulgaria, Czechia, Romania and Spain.
+- The remaining 10 fail two or three tests.
+
+**Surprise:** I expected at least 5 countries, not 2. I also expected the selected countries to be larger, with a bigger population and perhaps a higher standard of living (although I did not measure that). The two that pass are small: Estonia has about 44,500 ICT specialists and Malta about 14,300, against about 2.07 million in Germany.
+
+**So what:** The talent and cost tests pull in opposite directions: countries with a large ICT workforce tend to be expensive, and cheaper countries tend to have a smaller one. Only two countries balance both, so the next step is to compare Estonia and Malta on other criteria, such as geographic and political risk and the size of each market.
+
+**Limitation:** The result is sensitive to the thresholds. The talent benchmark is rounded to 4.6%, so Czechia and Slovenia (4.5%) fail by 0.1 points, and the Netherlands misses the pipeline test (4.43% against 4.55%). Shares also hide size: Estonia and Malta pass on percentages, but their absolute talent pools are small. Salaries are not adjusted for cost of living.
 
 <details>
 <summary>SQL query</summary>
 
-```sql
--- Paste your query here
-```
+[paste the query here]
 
 </details>
 
-(Full file: [04_pergunta1_emprego_tic.sql](LINK))
-
+(Full file: [02_question1_shortlist_countries.sql](link))
 ### Question 2
 
 [Repeat the same structure]
