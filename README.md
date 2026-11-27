@@ -140,6 +140,7 @@ The other 31 countries fail for different reasons:
 <details>
 <summary>SQL query</summary>
 
+```sql
 SELECT country,
        -- Values behind each test, so the result is not lost
        ict_specialists_pct,
@@ -175,6 +176,7 @@ INNER JOIN graduates USING (country)
 INNER JOIN earnings USING (country)
 -- Countries that pass come first, then alphabetical order
 ORDER BY passes_all DESC, country;
+```
 
 </details>
 
