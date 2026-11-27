@@ -34,7 +34,7 @@ To run this project on your machine you need DuckDB and an SQL editor such as DB
 ## Schema Diagram
 
 All tables are joined by `country`. `eu_reference` is not joined: the queries read its values with subqueries by metric name.
-![Uploading europe_expansion_schema.png…]()
+![Schema Diagram](docs/europe_expansion_schema.png)
 
 ## Database and Tools
 
