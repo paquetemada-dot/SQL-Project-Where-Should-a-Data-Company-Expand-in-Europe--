@@ -104,12 +104,12 @@ The goal was to find countries where a company could build a team of ICT profess
 **Why these thresholds**
 
 - **Talent pool:** a share above the EU-27 figure means there is a workforce available to hire from.
-- **Pipeline:** [Your sentence: why does future supply matter?]
-- **Cost:** [Your sentence: why does a +10% cap keep the company competitive without overpaying?]
+- **Pipeline:** the talent pool test only shows who is employed today. A country with many ICT specialists but few ICT graduates may struggle to keep that workforce growing, so the company could find hiring harder over time. This test checks that new qualified people keep entering the market.
+- **Cost:** the company wants to hire skilled people without paying far above the market. A salary much higher than the median makes a team expensive to build. Using the median of the 33 countries as the reference keeps one very expensive country from distorting the limit.
 
 **Why a +10% cap**
 
-[Your sentence: why 10% and not another value?]
+The 10% is a judgement call, not a value derived from the data. I allowed a small margin above the median so that countries only slightly above it are not excluded for a small difference. A different margin could change the shortlist, so this is listed as a limitation of the analysis.
 
 ### Question 1
 
