@@ -1,10 +1,20 @@
 # SQL Project: Where Should a Data Company Expand in Europe?
 
+## Quick Summary
+
+**Decision:** Which European country should a tech company open its next office in?
+
+**Answer:** Only 2 of 33 countries pass all three tests (talent pool, pipeline and cost): **Estonia and Malta**. Czechia and Slovenia are the closest reserve options, each missing the talent test by only 0.1 points.
+
+**Main caveat:** Both countries are small, so they pass on percentages but have small absolute talent pools. The result also depends on thresholds that are judgement calls, such as the +10% salary cap.
+
+Each question below is collapsed. Click to expand it.
+
 ## Description
 
 A tech company wants to expand into a new European country but has no simple way to compare where to open. This project shortlists the countries that pass three tests at once, using 2022 data: a share of ICT specialists and a share of ICT graduates above the EU average, and a salary at most 10% above the European median, so the company stays competitive without overpaying.
 
-The comparison uses three Eurostat datasets joined by country. Stack Overflow Developer Survey 2022 data on data analyst salaries is used as a complement, not as a test, because only 6 countries have 20 or more responses. Salaries are not adjusted for cost of living.
+The comparison uses three Eurostat datasets joined by country. Stack Overflow Developer Survey 2022 data on data analyst salaries is used as a complement, not as a test, because only 6 countries have 20 or more responses. For that reason, the Stack Overflow comparisons in Question 3 use a lower threshold of 10 responses per country. Salaries are not adjusted for cost of living.
 
 ## Installation
 
@@ -19,21 +29,11 @@ To run this project on your machine you need DuckDB and an SQL editor such as DB
    * `eu_reference` from `eu_reference.csv`
 3. Run the queries in the [queries](queries) folder in numerical order.
 
-`01_extract_so_analysts.sql` is only for reference: it shows how the Stack Overflow extract was made from the original survey file, which is not included in this repository.
+`01_extract_so_analysts.sql` is only for reference. It shows how the Stack Overflow extract was made from the original survey file, which is not included in this repository.
 
 ## Schema Diagram
 
-⚠️ ![Schema Diagram](https://github.com/avishek09/Music-Store-Analysis/assets/75924699/993e1d5d-0ae0-4034-9e20-202a2916c84c)
-
-<!-- ## Usage
-
-Provide instructions and examples for use. Include screenshots as needed.
-
-To add a screenshot, create an `assets/images` folder in your repository and upload your screenshot to it. Then, using the relative filepath, add it to your README using the following syntax:
-
-    ```md
-    ![schema](MusicDatabaseSchema.png)
-    ``` -->
+<!-- Add your own schema diagram here, e.g. ![Schema Diagram](assets/images/schema.png) -->
 
 ## Database and Tools
 
@@ -43,13 +43,10 @@ To add a screenshot, create an `assets/images` folder in your repository and upl
 
 ## License
 
-- **Eurostat:** reuse is authorised with attribution. Source: Eurostat, datasets earn_ses22_49, isoc_sks_itspt and educ_uoe_grad02, accessed 20 November 2026. The data was filtered to selected countries and year (2022).
-- **Stack Overflow Developer Survey 2022:** licensed under the ODbL 1.0, © Stack Exchange Inc. The file in the raw folder is a reduced extract (data or business analysts with a valid salary, 1,940 responses), shared under the same license. Original data: github.com/StackExchange/Survey, archive/2022.
-
+- **Eurostat:** Reuse is authorised with attribution. Source: Eurostat, datasets earn_ses22_49, isoc_sks_itspt and educ_uoe_grad02, accessed 20 November 2026. The data was filtered to selected countries and year (2022).
+- **Stack Overflow Developer Survey 2022:** Licensed under the ODbL 1.0, © Stack Exchange Inc. The file in the raw folder is a reduced extract (data or business analysts with a valid salary, 1,940 responses), shared under the same license. The clean file used in the analysis has 429 rows. Original data: github.com/StackExchange/Survey, archive/2022.
 
 ## Data Dictionary
-
-⚠️Os nomes das tabelas têm de ser os que usares no DuckDB. Se mudares algum, atualiza esta lista. | Se acrescentares colunas calculadas na análise (por exemplo ict_grad_pct), junta-as aqui.
 
 All data refers to 2022. Empty cells mean the country has no value in the source.
 
@@ -79,7 +76,7 @@ All sources were reduced to 2022 and to the European countries present in every 
 **Stack Overflow (data or business analysts)**
 - Kept 32 European countries, full-time employees (including those who also freelance) at organisations with 10 or more employees, to match the Eurostat scope.
 - Used ConvertedCompYearly (already in USD) and removed implausible salaries (below 5,000 or above 500,000 USD).
-- Final extract: 1,940 to 429 rows.
+- Raw extract: 1,940 rows. Final clean file after these filters: 429 rows.
 
 **Eurostat (earnings, ICT specialists, graduates)**
 - Removed aggregate rows (EU-27, euro area). The EU-27 values are kept as benchmarks in a separate table, eu_reference.
@@ -98,22 +95,23 @@ The goal was to find countries where a company could build a team of ICT profess
 | # | Test | Metric | Threshold |
 |---|------|--------|-----------|
 | 1 | Talent pool | ICT specialists as a share of total employment (`ict_specialists_pct`) | Above the EU-27 figure of 4.6% (stored in `eu_reference`) |
-| 2 | Pipeline | ICT graduates as a share of all graduates (`graduates_ict / graduates_total`) | Above the EU-27 figure of about 4.5% (193,682 / 4,260,058, stored in eu_reference) |
+| 2 | Pipeline | ICT graduates as a share of all graduates (`graduates_ict / graduates_total`) | Above the EU-27 figure of about 4.55% (193,682 / 4,260,058, stored in `eu_reference`) |
 | 3 | Cost | Average annual ICT salary (`salary_eur`) | At most 10% above the median of the 33 country figures |
 
 **Why these thresholds**
 
-- **Talent pool:** a share above the EU-27 figure means there is a workforce available to hire from.
-- **Pipeline:** the talent pool test only shows who is employed today. A country with many ICT specialists but few ICT graduates may struggle to keep that workforce growing, so the company could find hiring harder over time. This test checks that new qualified people keep entering the market.
-- **Cost:** the company wants to hire skilled people without paying far above the market. A salary much higher than the median makes a team expensive to build. Using the median of the 33 countries as the reference keeps one very expensive country from distorting the limit.
+- **Talent pool:** A share above the EU-27 figure means there is a workforce available to hire from.
+- **Pipeline:** The talent pool test only shows who is employed today. A country with many ICT specialists but few ICT graduates may struggle to keep that workforce growing, so the company could find hiring harder over time. This test checks that new qualified people keep entering the market.
+- **Cost:** The company wants to hire skilled people without paying far above the market. A salary much higher than the median makes a team expensive to build. Using the median of the 33 countries as the reference keeps one very expensive country from distorting the limit.
 
 **Why a +10% cap**
 
 The 10% is a judgement call, not a value derived from the data. I allowed a small margin above the median so that countries only slightly above it are not excluded for a small difference. A different margin could change the shortlist, so this is listed as a limitation of the analysis.
 
-### Question 1
+<details>
+<summary><b>Question 1: Which countries pass all three tests?</b></summary>
 
-Which countries pass all three tests: talent pool, pipeline and cost?
+<br>
 
 **Hypothesis:** At least 5 countries would pass all three tests.
 
@@ -132,7 +130,7 @@ The other 31 countries fail for different reasons:
 |---|---|---|
 | Cost only | 8 | Austria, Denmark, Finland, Germany, Ireland, Luxembourg, Norway, Sweden |
 | Talent only | 13 | Bulgaria, Czechia, Romania, Spain |
-| Two or three tests | 10 | n/a |
+| Two or three tests | 10 | 8 pass only one test and 2 pass none (see Question 2) |
 
 **Surprise:** I expected at least 5 countries, not 2. I also expected the selected countries to be larger, with a bigger population and perhaps a higher standard of living (although I did not measure that). The two that pass are small: Estonia has about 44,500 ICT specialists and Malta about 14,300, against about 2.07 million in Germany.
 
@@ -140,6 +138,7 @@ The other 31 countries fail for different reasons:
 
 **Limitation:**
 - The result is sensitive to the thresholds. The talent benchmark is rounded to 4.6%, so Czechia and Slovenia (4.5%) fail by 0.1 points, and the Netherlands misses the pipeline test (4.43% against 4.55%).
+- The +10% salary cap is a judgement call and was not tested against other values.
 - Shares hide size: Estonia and Malta pass on percentages, but their absolute talent pools are small.
 - Salaries are not adjusted for cost of living.
 
@@ -188,9 +187,12 @@ ORDER BY passes_all DESC, country;
 
 (Full file: [02_question1_shortlist_countries.sql](queries/02_question1_shortlist_countries.sql))
 
-### Question 2
+</details>
 
-Which countries come closest to passing all three tests, and which test do they miss?
+<details>
+<summary><b>Question 2: Which countries come closest to passing, and which test do they miss?</b></summary>
+
+<br>
 
 **Hypothesis:** Few countries would be close to passing, since only 2 countries fit all three tests perfectly.
 
@@ -203,7 +205,7 @@ Which countries come closest to passing all three tests, and which test do they 
 | 1 test | 8 |
 | 0 tests | 2 |
 
-The closest countries, ranked by tests passed and then by their worst gap. Gaps are shown as % of the limit: positive means the country passes with room, negative means it fails.
+The closest countries, ranked by tests passed and then by their worst gap. Gaps are shown as % of the limit: Positive means the country passes with room, negative means it fails.
 
 | Rank | Country | Tests passed | Talent gap (%) | Pipeline gap (%) | Cost gap (%) |
 |---|---|---|---|---|---|
@@ -225,7 +227,7 @@ What the 21 countries that pass two tests miss:
 | Cost only | 8 | By 30.9% or more (Sweden, Finland, Germany, Austria, Luxembourg, Denmark, Norway, Ireland) |
 | Pipeline only | 0 | n/a |
 
-**Surprise:** I expected few close countries, but 7 miss the talent test by less than 10% of the limit. The two kinds of failure are also very different: talent misses are small, while cost misses are large, and no country fails only the pipeline test.
+**Surprise:** I expected few close countries, but 7 miss the talent test by less than 10% of the limit. The two kinds of failure are also very different: Talent misses are small, while cost misses are large, and no country fails only the pipeline test.
 
 **So what:** Czechia and Slovenia are the closest reserve options, each 2.2% below the talent limit. The countries that miss only on cost are structurally expensive, so they are unlikely to become viable even if the cost cap is relaxed.
 
@@ -299,9 +301,14 @@ ORDER BY closeness_rank;
 
 (Full file: [03_question2_closest_to_passing.sql](queries/03_question2_closest_to_passing.sql))
 
-### Question 3
+</details>
 
-If we look only at data professionals, does the country ranking by salary change?
+<details>
+<summary><b>Question 3: If we look only at data professionals, does the country ranking by salary change?</b></summary>
+
+<br>
+
+This question looks specifically at people who work with data, while Questions 1 and 2 use ICT-wide figures. It tests whether the cost picture holds for the profile the company is most likely to hire.
 
 **Hypothesis:** Data professionals would earn more than the average analyst, and this premium would be large enough to change the order of the countries.
 
@@ -354,8 +361,8 @@ GROUP BY country, salary_eur
 HAVING COUNT(*) >= 10
 ORDER BY so_median_eur DESC;
 
--- Query B: does the ranking change for data professionals?
--- Step 1: median salary per country, all analysts
+-- Query B: Does the ranking change for data professionals?
+-- Step 1: Median salary per country, all analysts
 WITH total AS (
     SELECT country,
            COUNT(*) AS responses_all,
@@ -364,7 +371,7 @@ WITH total AS (
     GROUP BY country
     HAVING COUNT(*) >= 10
 ),
--- Step 2: same calculation, only for analysts who are also data scientists or data engineers
+-- Step 2: Same calculation, only for analysts who are also data scientists or data engineers
 segment AS (
     SELECT country,
            COUNT(*) AS responses_seg,
@@ -374,7 +381,7 @@ segment AS (
     GROUP BY country
     HAVING COUNT(*) >= 10
 )
--- Step 3: join both by country and rank each group by median salary
+-- Step 3: Join both by country and rank each group by median salary
 SELECT country,
        responses_all,
        median_all,
@@ -391,14 +398,16 @@ ORDER BY rank_seg;
 
 (Full file: [04_question3_segment_ranking.sql](queries/04_question3_segment_ranking.sql))
 
+</details>
+
 ## Limitations
 
 * The Stack Overflow survey is self-selected, not a random sample. Salaries are self-reported, and analysts who did not report a salary are excluded.
 * Eurostat salaries, ICT specialists and ICT graduates cover the whole ICT field, not data analysts specifically. Salaries also cover only companies with 10 or more employees, which leaves out microenterprises and many startups.
 * The analysis is a 2022 snapshot, because Eurostat earnings data is only published every four years. Shares (% of employment, % of graduates) show the weight of ICT in a country, not the size of its market.
-* Salaries are in euros and are not adjusted for cost of living. 
+* Salaries are in euros and are not adjusted for cost of living.
 * Stack Overflow salaries are in USD and were converted to EUR at 1.0530 USD per EUR (ECB euro foreign exchange reference rate, average from 3 January to 30 December 2022).
-* Only countries with at least 20 Stack Overflow responses were compared, so smaller countries are excluded. The full list of countries not covered is in the Data Cleaning section.
+* Stack Overflow comparisons only include countries with at least 10 responses. A threshold of 20 would leave only 6 countries, so smaller countries are excluded from those comparisons.
 * Countries with very low salaries also pass the cost test. This may reflect a less mature ICT market, not an advantage.
 
 ## Author
