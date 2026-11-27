@@ -33,7 +33,7 @@ To run this project on your machine you need DuckDB and an SQL editor such as DB
 
 ## Schema Diagram
 
-<!-- Add your own schema diagram here, e.g. ![Schema Diagram](assets/images/schema.png) -->
+⚠️ <!-- Add your own schema diagram here, e.g. ![Schema Diagram](assets/images/schema.png) -->
 
 ## Database and Tools
 
