@@ -436,5 +436,6 @@ ORDER BY rank_seg;
 Madalena Pacheco | [LinkedIn](https://www.linkedin.com/in/madalenapacheco18)
 
 Personal project using public data. Not affiliated with or endorsed by any employer.
+
 **How I used AI:** 
 I used Claude to review my drafts, structure the README, and check numbers against the output files. 
