@@ -187,9 +187,117 @@ ORDER BY passes_all DESC, country;
 </details>
 
 (Full file: [02_question1_shortlist_countries.sql](queries/02_question1_shortlist_countries.sql))
+
 ### Question 2
 
-[Repeat the same structure]
+Which countries come closest to passing all three tests, and which test do they miss?
+
+**Hypothesis:** Few countries would be close to passing, since only 2 countries fit all three tests perfectly.
+
+**Result:** Many countries came close. 21 of the 33 countries pass two of the three tests, and 7 of them miss the third by less than 10% of the limit. That gives several options to consider if the ideal countries are not chosen.
+
+| Passes | Countries |
+|---|---|
+| 3 tests | 2 |
+| 2 tests | 21 |
+| 1 test | 8 |
+| 0 tests | 2 |
+
+The closest countries, ranked by tests passed and then by their worst gap. Gaps are shown as % of the limit: positive means the country passes with room, negative means it fails.
+
+| Rank | Country | Tests passed | Talent gap (%) | Pipeline gap (%) | Cost gap (%) |
+|---|---|---|---|---|---|
+| 1 | Estonia | 3 | 43.5 | 110.9 | 15.7 |
+| 2 | Malta | 3 | 8.7 | 26.7 | 14.6 |
+| 3 (tie) | Czechia | 2 | -2.2 | 20.5 | 17.6 |
+| 3 (tie) | Slovenia | 2 | -2.2 | 4.5 | 8.7 |
+| 5 (tie) | Latvia | 2 | -4.3 | 19.4 | 30.7 |
+| 5 (tie) | Lithuania | 2 | -4.3 | 9.8 | 9.1 |
+| 7 (tie) | Slovakia | 2 | -6.5 | 5.1 | 33.4 |
+| 7 (tie) | Spain | 2 | -6.5 | 15.0 | 15.2 |
+| 9 | Hungary | 2 | -8.7 | 49.6 | 42.7 |
+
+What the 21 countries that pass two tests miss:
+
+| Test missed | Countries | How far from the limit |
+|---|---|---|
+| Talent only | 13 | 7 of them by less than 10% (Czechia, Slovenia, Latvia, Lithuania, Slovakia, Spain, Hungary) |
+| Cost only | 8 | By 30.9% or more (Sweden, Finland, Germany, Austria, Luxembourg, Denmark, Norway, Ireland) |
+| Pipeline only | 0 | n/a |
+
+**Surprise:** [Draft: I expected few close countries, but 7 miss the talent test by less than 10% of the limit. The two kinds of failure are also very different: talent misses are small, while cost misses are large, and no country fails only the pipeline test.]
+
+**So what:** [Draft: Czechia and Slovenia are the closest reserve options, each 2.2% below the talent limit. The countries that miss only on cost are structurally expensive, so they are unlikely to become viable even if the cost cap is relaxed.]
+
+**Limitation:**
+- Georgia, Montenegro and the United Kingdom appear in at least one of the other two Eurostat tables but not in the earnings table. The `INNER JOIN` leaves them out, so they were never tested and only 33 countries are ranked.
+- Talent shares are published with one decimal, so a gap of 0.1 points (2.2% of the limit) is within rounding. Czechia, Slovenia, Latvia and Lithuania could pass or fail with slightly different data.
+- The ranking treats the three tests as equally important, and uses the worst gap to break ties. This is a judgement call, and a company that values cost more than talent could rank the countries differently.
+
+<details>
+<summary>SQL query</summary>
+
+```sql
+-- Step 1: Reuse the Question 1 query as a CTE, so the three tests are calculated only once
+WITH tests AS (
+    SELECT country,
+           -- Values behind each test, so the result is not lost
+           ict_specialists_pct,
+           ROUND(graduates_ict / graduates_total * 100, 2) AS ict_grad_pct,
+           salary_eur,
+           -- Limits for each test, as columns
+           (SELECT value FROM eu_reference WHERE metric = 'ict_specialists_pct') AS talent_limit,
+           (SELECT value FROM eu_reference WHERE metric = 'graduates_ict')
+               / (SELECT value FROM eu_reference WHERE metric = 'graduates_total') * 100 AS pipeline_limit,
+           (SELECT MEDIAN(salary_eur) FROM earnings) * 1.1 AS cost_limit,
+           -- Test 1 (Talent): ICT specialists share vs EU-27 benchmark from eu_reference
+           CASE WHEN ict_specialists_pct >=
+                (SELECT value FROM eu_reference WHERE metric = 'ict_specialists_pct')
+                THEN 'Continues' ELSE 'Does not continue'
+           END AS ict_specialist_pct_continue,
+           -- Test 2 (Pipeline): ICT graduates share vs EU-27 share (graduates_ict / graduates_total)
+           CASE WHEN graduates_ict / graduates_total * 100 >=
+                (SELECT value FROM eu_reference WHERE metric = 'graduates_ict')
+                / (SELECT value FROM eu_reference WHERE metric = 'graduates_total') * 100
+                THEN 'Continues' ELSE 'Does not continue'
+           END AS graduates_ict_continue,
+           -- Test 3 (Cost): salary at most 10% above the median of all countries
+           CASE WHEN salary_eur <= (SELECT MEDIAN(salary_eur) FROM earnings) * 1.1
+                THEN 'Continues' ELSE 'Does not continue'
+           END AS salary_eur_continue
+    -- Start from ICT specialists and join the other two tables by country
+    FROM ict_specialists
+    INNER JOIN graduates USING (country)
+    INNER JOIN earnings USING (country)
+),
+-- Step 2: Count the tests passed and calculate the gap to each limit, as % of the limit
+-- (positive = passes with room, negative = fails)
+distances AS (
+    SELECT country,
+           (CASE WHEN ict_specialist_pct_continue = 'Continues' THEN 1 ELSE 0 END)
+         + (CASE WHEN graduates_ict_continue = 'Continues' THEN 1 ELSE 0 END)
+         + (CASE WHEN salary_eur_continue = 'Continues' THEN 1 ELSE 0 END) AS tests_passed,
+           ROUND((ict_specialists_pct - talent_limit) / talent_limit * 100, 1) AS talent_gap_pct,
+           ROUND((ict_grad_pct - pipeline_limit) / pipeline_limit * 100, 1) AS pipeline_gap_pct,
+           -- For cost, being below the limit is good, so the subtraction is reversed
+           ROUND((cost_limit - salary_eur) / cost_limit * 100, 1) AS cost_gap_pct
+    FROM tests
+)
+-- Step 3: Rank by tests passed, tie-break by the least bad gap (the worst of the three gaps)
+SELECT country,
+       tests_passed,
+       talent_gap_pct,
+       pipeline_gap_pct,
+       cost_gap_pct,
+       RANK() OVER (ORDER BY tests_passed DESC,
+                    LEAST(talent_gap_pct, pipeline_gap_pct, cost_gap_pct) DESC) AS closeness_rank
+FROM distances
+ORDER BY closeness_rank;
+```
+
+</details>
+
+(Full file: [03_question2_closest_to_passing.sql](queries/03_question2_closest_to_passing.sql))
 
 ## Limitations
 
