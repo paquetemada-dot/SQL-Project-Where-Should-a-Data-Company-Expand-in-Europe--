@@ -225,9 +225,9 @@ What the 21 countries that pass two tests miss:
 | Cost only | 8 | By 30.9% or more (Sweden, Finland, Germany, Austria, Luxembourg, Denmark, Norway, Ireland) |
 | Pipeline only | 0 | n/a |
 
-**Surprise:** [Draft: I expected few close countries, but 7 miss the talent test by less than 10% of the limit. The two kinds of failure are also very different: talent misses are small, while cost misses are large, and no country fails only the pipeline test.]
+**Surprise:** I expected few close countries, but 7 miss the talent test by less than 10% of the limit. The two kinds of failure are also very different: talent misses are small, while cost misses are large, and no country fails only the pipeline test.
 
-**So what:** [Draft: Czechia and Slovenia are the closest reserve options, each 2.2% below the talent limit. The countries that miss only on cost are structurally expensive, so they are unlikely to become viable even if the cost cap is relaxed.]
+**So what:** Czechia and Slovenia are the closest reserve options, each 2.2% below the talent limit. The countries that miss only on cost are structurally expensive, so they are unlikely to become viable even if the cost cap is relaxed.
 
 **Limitation:**
 - Georgia, Montenegro and the United Kingdom appear in at least one of the other two Eurostat tables but not in the earnings table. The `INNER JOIN` leaves them out, so they were never tested and only 33 countries are ranked.
