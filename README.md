@@ -299,6 +299,98 @@ ORDER BY closeness_rank;
 
 (Full file: [03_question2_closest_to_passing.sql](queries/03_question2_closest_to_passing.sql))
 
+### Question 3
+
+If we look only at data professionals, does the country ranking by salary change?
+
+**Hypothesis:** Data professionals would earn more than the average analyst, and this premium would be large enough to change the order of the countries.
+
+**Result:** Mostly no. Among the 7 countries with at least 10 responses in both groups, the top four (Netherlands, Germany, Sweden and Spain) keep the same positions. Italy rises one place (6th to 5th) and France falls from 4th to 6th. Poland stays 7th.
+
+| Country | Median, all analysts (EUR) | Median, data professionals (EUR) | Rank, all | Rank, data professionals |
+|---|---|---|---|---|
+| Netherlands | 66,838 | 73,790 | 1 | 1 |
+| Germany | 65,829 | 72,923 | 2 | 2 |
+| Sweden | 54,986 | 57,880 | 3 | 3 |
+| Spain | 40,510 | 45,575 | 4 (tie) | 4 |
+| Italy | 34,434 | 42,536 | 6 | 5 |
+| France | 40,510 | 42,029 | 4 (tie) | 6 |
+| Poland | 32,940 | 31,624 | 7 | 7 |
+
+Data professionals earn more than the average analyst in 6 of the 7 countries, by 4% to 24%. Poland is the exception, 4% lower.
+
+I also compared the Stack Overflow median with the Eurostat salary, for the 12 countries with at least 10 responses. The two sources are within 10% of each other in 6 of them (Netherlands, Norway, Spain, Poland, Germany and Sweden). The gap is larger in Switzerland, Belgium, Slovenia, Italy, Greece and France, up to 28.5% below Eurostat in France.
+
+**Surprise:** The ranking is very stable. The segment changes how much is paid, but barely changes the order of the countries.
+
+**So what:** The cost picture from Questions 1 and 2 is unlikely to change if the company hires data specialists instead of general analysts, but it should budget for a premium of roughly 4% to 24% in most of these countries. Estonia, Malta and the reserve countries cannot be checked with this data.
+
+**Limitation:**
+- "Data professionals" means analysts who also list a data scientist or data engineer role. This is my definition, and a different one could change the result.
+- Only 7 countries have at least 10 responses in the segment, and some medians rest on very few people (Sweden has 10, Italy has 11).
+- Spain and France have the same overall median (40,510 EUR), so France's fall from 4th to 6th partly reflects how that tie breaks.
+- None of the countries from the shortlist or reserve list has enough responses. Estonia has 1 response and Malta has 2, so Stack Overflow cannot validate them.
+- Stack Overflow measures self-reported total compensation, including bonuses, before tax. Eurostat measures something different, and compares a median with an average, so the gaps show scale and not an exact validation.
+- Salaries were converted from USD to EUR at 1.0530 USD per EUR (ECB euro foreign exchange reference rate, average from 3 January to 30 December 2022).
+
+<details>
+<summary>SQL query</summary>
+
+```sql
+-- Query A: Stack Overflow median salary vs Eurostat salary, by country (all analysts)
+SELECT country,
+       COUNT(*) AS responses,
+       -- Stack Overflow median, converted from USD to EUR (ECB 2022 average rate)
+       ROUND(MEDIAN(salary_usd / 1.0530), 0) AS so_median_eur,
+       -- Eurostat salary, already in EUR
+       salary_eur AS eurostat_eur,
+       -- Gap as % of the Eurostat salary (negative = Stack Overflow is lower)
+       ROUND((MEDIAN(salary_usd / 1.0530) - salary_eur) / salary_eur * 100, 1) AS gap_pct
+FROM so_analysts
+-- Join the two sources by country; only countries in both tables remain
+INNER JOIN earnings USING (country)
+GROUP BY country, salary_eur
+-- Keep only countries with at least 10 responses
+HAVING COUNT(*) >= 10
+ORDER BY so_median_eur DESC;
+
+-- Query B: does the ranking change for data professionals?
+-- Step 1: median salary per country, all analysts
+WITH total AS (
+    SELECT country,
+           COUNT(*) AS responses_all,
+           ROUND(MEDIAN(salary_usd / 1.0530), 0) AS median_all
+    FROM so_analysts
+    GROUP BY country
+    HAVING COUNT(*) >= 10
+),
+-- Step 2: same calculation, only for analysts who are also data scientists or data engineers
+segment AS (
+    SELECT country,
+           COUNT(*) AS responses_seg,
+           ROUND(MEDIAN(salary_usd / 1.0530), 0) AS median_seg
+    FROM so_analysts
+    WHERE dev_type LIKE '%Data scientist%' OR dev_type LIKE '%Engineer, data%'
+    GROUP BY country
+    HAVING COUNT(*) >= 10
+)
+-- Step 3: join both by country and rank each group by median salary
+SELECT country,
+       responses_all,
+       median_all,
+       responses_seg,
+       median_seg,
+       RANK() OVER (ORDER BY median_all DESC) AS rank_all,
+       RANK() OVER (ORDER BY median_seg DESC) AS rank_seg
+FROM total
+INNER JOIN segment USING (country)
+ORDER BY rank_seg;
+```
+
+</details>
+
+(Full file: [04_question3_segment_ranking.sql](queries/04_question3_segment_ranking.sql))
+
 ## Limitations
 
 * The Stack Overflow survey is self-selected, not a random sample. Salaries are self-reported, and analysts who did not report a salary are excluded.
