@@ -180,7 +180,7 @@ ORDER BY passes_all DESC, country;
 
 </details>
 
-(Full file: [02_question1_shortlist_countries.sql](link))
+(Full file: [02_question1_shortlist_countries.sql](queries/02_question1_shortlist_countries.sql))
 ### Question 2
 
 [Repeat the same structure]
