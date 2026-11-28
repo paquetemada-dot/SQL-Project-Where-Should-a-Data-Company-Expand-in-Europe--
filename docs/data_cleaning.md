@@ -15,7 +15,7 @@ Tools: the Stack Overflow extraction was done in SQL (DuckDB). All other cleanin
 
 ## Stack Overflow (data or business analysts)
 
-Output: [dataset/clean/clean_so_analyst_2022.csv](dataset/clean/clean_so_analyst_2022.csv)
+Output: [dataset/clean/clean_so_analyst_2022.csv](../dataset/clean/clean_so_analyst_2022.csv)
 
 * Extracted the analysts from the original results.csv (104 MB): only respondents whose roles include "Data or business analyst" and with a valid salary. 1,940 rows. Query saved as queries/01_extract_so_analysts.sql.
 * Removed the YearsCodePro column, because it is not used in the analysis.
