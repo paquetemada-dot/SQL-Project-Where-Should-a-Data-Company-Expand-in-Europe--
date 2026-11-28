@@ -418,7 +418,7 @@ ORDER BY rank_seg;
 
 </details>
 
-(Full file: [04_question3_segment_ranking.sql](queries/04_question3_segment_ranking.sql))
+(Full file: [03_question2_closest_to_passing.sql](queries/03_question2_closest_to_passing.sql))
 
 </details>
 
