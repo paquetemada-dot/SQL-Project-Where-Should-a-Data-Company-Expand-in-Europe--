@@ -33,7 +33,7 @@ Output: [dataset/clean/clean_so_analyst_2022.csv](../dataset/clean/clean_so_anal
 
 ## Earnings (earn_ses22_49)
 
-Output: dataset/clean/eurostat_earn_ses22_49_ict_salaries_2022.csv
+Output: [dataset/clean/clean_eurostat_earn_ses22_49_ict_salaries_2022.csv](../dataset/clean/clean_eurostat_earn_ses22_49_ict_salaries_2022.csv)
 
 Scope: annual gross earnings, Information and communication (NACE J), companies with 10+ employees, euros, 2022.
 
