@@ -6,7 +6,7 @@
 
 **Answer:** Only 2 of 33 countries pass all three tests (talent pool, pipeline and cost): **Estonia and Malta**. Czechia and Slovenia are the closest reserve options, each missing the talent test by only 0.1 points.
 
-**Main caveat:** Both countries are small, so they pass on percentages but have small absolute talent pools. The result also depends on thresholds that are judgment calls, such as the +10% salary cap.
+**Main limitation:** Both countries are small, so they pass on percentages but have small absolute talent pools. The result also depends on thresholds that are judgment calls, such as the +10% salary cap.
 
 Each question below is collapsed. Click to expand it.
 
