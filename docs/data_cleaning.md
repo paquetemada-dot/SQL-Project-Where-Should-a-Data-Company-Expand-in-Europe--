@@ -45,7 +45,7 @@ Scope: annual gross earnings, Information and communication (NACE J), companies 
 
 ## ICT specialists (isoc_sks_itspt)
 
-Output: dataset/clean/eurostat_isoc_sks_itspt_ict_specialists_2022.csv
+Output: [dataset/clean/clean_eurostat_isoc_sks_itspt_ict_specialists_2022.csv](../dataset/clean/clean_eurostat_isoc_sks_itspt_ict_specialists_2022.csv)
 
 Unit: thousand persons and % of total employment. Year: 2022.
 
