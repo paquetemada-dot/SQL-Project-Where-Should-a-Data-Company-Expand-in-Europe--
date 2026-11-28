@@ -119,6 +119,7 @@ The goal was to find countries where a company could build a team of ICT profess
 | 2 | Pipeline | ICT graduates as a share of all graduates (`graduates_ict / graduates_total`) | At or above the EU-27 figure of about 4.55% (193,682 / 4,260,058, stored in `eu_reference`) |
 | 3 | Cost | Average annual ICT salary (`salary_eur`) | At most 10% above the median of the 33 country figures |
 
+
 **Why these thresholds**
 
 - **Talent pool:** A share at or above the EU-27 figure means there is a workforce available to hire from.
