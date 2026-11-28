@@ -424,10 +424,10 @@ ORDER BY rank_seg;
 
 ## Limitations
 
-* The Stack Overflow survey is self-selected, not a random sample. Salaries are self-reported, and analysts who did not report a salary are excluded.
 * Eurostat salaries, ICT specialists and ICT graduates cover the whole ICT field, not data analysts specifically. Salaries also cover only companies with 10 or more employees, which leaves out microenterprises and many startups.
 * The analysis is a 2022 snapshot, because Eurostat earnings data is only published every four years. Shares (% of employment, % of graduates) show the weight of ICT in a country, not the size of its market.
 * Salaries are in euros and are not adjusted for cost of living.
+* The Stack Overflow survey is self-selected, not a random sample. Salaries are self-reported, and analysts who did not report a salary are excluded.
 * Stack Overflow salaries are in USD and were converted to EUR at 1.0530 USD per EUR (ECB euro foreign exchange reference rate, average from January 3 to December 30, 2022).
 * Stack Overflow comparisons only include countries with at least 10 responses. A threshold of 20 would leave only 6 countries, so smaller countries are excluded from those comparisons.
 * Countries with very low salaries also pass the cost test. This may reflect a less mature ICT market, not an advantage.
