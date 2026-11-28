@@ -31,7 +31,7 @@ To run this project on your machine you need DuckDB and an SQL editor such as DB
 
 ## Schema Diagram
 
-All tables are joined by `country`. `eu_reference` is not joined: the queries read its values with subqueries by metric name.
+All tables are joined by `country`. `eu_reference` is not joined, the queries read its values with subqueries by metric name.
 
 ![Schema Diagram](docs/europe_expansion_schema.png)
 
@@ -67,7 +67,7 @@ All data refers to 2022. Empty cells mean the country has no value in the source
 | graduates | country | Country name |
 | graduates | graduates_total | Tertiary graduates (levels 5 to 8), all fields of education, in persons |
 | graduates | graduates_ict | Tertiary graduates in ICT (ISCED-F 06), in persons |
-| eu_reference | metric | Name of the EU-27 benchmark: `ict_specialists_pct`, `ict_specialists_thousand`, `graduates_total` or `graduates_ict` |
+| eu_reference | metric | Name of the EU-27 benchmark `ict_specialists_pct`, `ict_specialists_thousand`, `graduates_total` or `graduates_ict` |
 | eu_reference | value | EU-27 value for that metric. `ict_specialists_thousand` is stored for reference but not used in the queries |
 | eu_reference | source | Eurostat dataset the value comes from |
 
@@ -75,12 +75,12 @@ All data refers to 2022. Empty cells mean the country has no value in the source
 
 | Query | Column | Description |
 |---|---|---|
-| Question 1 | ict_grad_pct | ICT graduates as % of all graduates: `graduates_ict / graduates_total * 100`, rounded to 2 decimals |
-| Question 1 | ict_specialist_pct_continue | Test 1 (Talent): "Continues" if `ict_specialists_pct` is at or above the EU-27 figure, otherwise "Does not continue" |
-| Question 1 | graduates_ict_continue | Test 2 (Pipeline): "Continues" if `ict_grad_pct` is at or above the EU-27 share, otherwise "Does not continue" |
-| Question 1 | salary_eur_continue | Test 3 (Cost): "Continues" if `salary_eur` is at most 10% above the median of all countries, otherwise "Does not continue" |
+| Question 1 | ict_grad_pct | ICT graduates as % of all graduates `graduates_ict / graduates_total * 100`, rounded to 2 decimals |
+| Question 1 | ict_specialist_pct_continue | Test 1 (Talent) "Continues" if `ict_specialists_pct` is at or above the EU-27 figure, otherwise "Does not continue" |
+| Question 1 | graduates_ict_continue | Test 2 (Pipeline) "Continues" if `ict_grad_pct` is at or above the EU-27 share, otherwise "Does not continue" |
+| Question 1 | salary_eur_continue | Test 3 (Cost) "Continues" if `salary_eur` is at most 10% above the median of all countries, otherwise "Does not continue" |
 | Question 1 | passes_all | "Passes all three" if all three tests are met, otherwise "Fails" |
-| Question 2 | talent_limit, pipeline_limit, cost_limit | Limit used for each test: The EU-27 specialists share, the EU-27 graduates share, and the median salary plus 10% |
+| Question 2 | talent_limit, pipeline_limit, cost_limit | Limit used for each test The EU-27 specialists share, the EU-27 graduates share, and the median salary plus 10% |
 | Question 2 | tests_passed | Number of tests passed, from 0 to 3 |
 | Question 2 | talent_gap_pct, pipeline_gap_pct, cost_gap_pct | Distance to each limit as % of the limit. Positive means the country passes with room, negative means it fails. For cost the sign is reversed, because a lower salary is better |
 | Question 2 | closeness_rank | Rank by tests passed, with ties broken by the worst of the three gaps |
