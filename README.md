@@ -8,7 +8,7 @@
 
 **Main limitation:** Both countries are small, so they pass on percentages but have small absolute talent pools. The result also depends on thresholds that are judgment calls, such as the +10% salary cap.
 
-Each question below is in the "Data Questions"section, click it to explore further.
+Each question below is in the "Data Questions" section, click it to explore further.
 
 ## Description
 
