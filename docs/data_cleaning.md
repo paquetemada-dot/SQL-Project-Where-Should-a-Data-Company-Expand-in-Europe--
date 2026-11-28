@@ -31,7 +31,7 @@ Output: [dataset/clean/clean_so_analyst_2022.csv](../dataset/clean/clean_so_anal
 * Checked country names: No extra spaces, no empty values, and every name matches the Eurostat files (test join: 0 rows with missing values).
 * Final extract: 429 rows across 32 countries. Only 6 countries have 20 or more responses (Germany, Poland, Netherlands, France, Spain and Italy). Switzerland has 19.
 
-## Earnings (earn_ses22_49)
+## Earnings
 
 Output: [dataset/clean/clean_eurostat_earn_ses22_49_ict_salaries_2022.csv](../dataset/clean/clean_eurostat_earn_ses22_49_ict_salaries_2022.csv)
 
@@ -43,7 +43,7 @@ Scope: Annual gross earnings, Information and communication (NACE J), companies 
 * Kept only the Total column and renamed the columns to country and salary_eur.
 * Set salary_eur to plain numbers (no € symbol).
 
-## ICT specialists (isoc_sks_itspt)
+## ICT specialists
 
 Output: [dataset/clean/clean_eurostat_isoc_sks_itspt_ict_specialists_2022.csv](../dataset/clean/clean_eurostat_isoc_sks_itspt_ict_specialists_2022.csv)
 
@@ -55,7 +55,7 @@ Unit: Thousand persons and % of total employment. Year: 2022.
 * The United Kingdom and Montenegro have no values.
 * Flags (raw sheets "Flags 1" and "Flags 2", identical): (e) estimated: Ireland, Croatia, Italy, Hungary, Romania, Iceland, Bosnia and Herzegovina (and the EU-27 value). (d) definition differs: Spain, France. Values kept as reported.
 
-## Graduates (educ_uoe_grad02)
+## Graduates
 
 Output: [dataset/clean/clean_eurostat_educ_uoe_grad02_graduates_2022.csv](../dataset/clean/clean_eurostat_educ_uoe_grad02_graduates_2022.csv)
 
@@ -67,7 +67,7 @@ Unit: Number of graduates, tertiary education (levels 5 to 8), both sexes. Year:
 * The United Kingdom, Montenegro and Georgia have no values.
 * Flags (raw sheets "Flags 1" and "Flags 2"): (d) definition differs: Ireland in both sheets, and Poland in the ICT sheet. Poland's ICT value is also (e) estimated. Values kept as reported.
 
-## EU reference (eu_reference)
+## EU reference
 
 Output: [dataset/clean/clean_eurostat_isoc_sks_itspt_ict_specialists_reference_2022.csv](../dataset/clean/clean_eurostat_isoc_sks_itspt_ict_specialists_reference_2022.csv)
 
