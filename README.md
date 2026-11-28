@@ -22,7 +22,7 @@ To run this project on your machine you need DuckDB and an SQL editor such as DB
 
 1. Create a DuckDB database file (e.g., `projeto.duckdb`).
 2. Import the CSV files from the [dataset/clean](dataset/clean) folder into tables, using these names:
-   * `so_analysts` from `clean_so_analyst_202611201046.csv`
+   * `so_analysts` from `clean_so_analyst_2022.csv`
    * `earnings` from `clean_eurostat_earn_ses22_49_ict_salaries_2022.csv`
    * `ict_specialists` from `clean_eurostat_isoc_sks_itspt_ict_specialists_2022.csv`
    * `graduates` from `clean_eurostat_educ_uoe_grad02_graduates_2022.csv`
