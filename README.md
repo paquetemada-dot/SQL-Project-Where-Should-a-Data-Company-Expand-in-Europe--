@@ -22,11 +22,11 @@ To run this project on your machine you need DuckDB and an SQL editor such as DB
 
 1. Create a DuckDB database file (e.g., `projeto.duckdb`).
 2. Import the CSV files from the [dataset/clean](dataset/clean) folder into tables, using these names:
-   * `so_analysts` from `so_2022_analysts_clean.csv`
-   * `earnings` from `eurostat_earn_ses22_49_ict_salaries_2022.csv`
-   * `ict_specialists` from `eurostat_isoc_sks_itspt_ict_specialists_2022.csv`
-   * `graduates` from `eurostat_educ_uoe_grad02_graduates_2022.csv`
-   * `eu_reference` from `eu_reference.csv`
+   * `so_analysts` from `clean_so_analyst_202611201046.csv`
+   * `earnings` from `clean_eurostat_earn_ses22_49_ict_salaries_2022.csv`
+   * `ict_specialists` from `clean_eurostat_isoc_sks_itspt_ict_specialists_2022.csv`
+   * `graduates` from `clean_eurostat_educ_uoe_grad02_graduates_2022.csv`
+   * `eu_reference` from `clean_eurostat_isoc_sks_itspt_ict_specialists_[COMPLETAR].csv`
 3. Run the queries in the [queries](queries) folder in numerical order.
 
 `01_extract_so_analysts.sql` is only for reference. It shows how the Stack Overflow extract was made from the original survey file, which is not included in this repository.
