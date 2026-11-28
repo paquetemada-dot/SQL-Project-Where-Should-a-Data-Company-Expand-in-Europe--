@@ -352,13 +352,13 @@ I also compared the Stack Overflow median with the Eurostat salary, for the 12 c
 
 **Surprise:** The ranking is very stable. The segment changes how much is paid, but barely changes the order of the countries.
 
-**So what:** The cost picture from Questions 1 and 2 is unlikely to change if the company hires data specialists instead of general analysts, but it should budget for a premium of roughly 4% to 24% in most of these countries. Estonia, Malta and the reserve countries cannot be checked with this data.
+**So what:** Estonia and Malta cannot be checked with this data. Among the reserve countries, only Spain has enough responses in the data professionals segment, so the premium cannot be confirmed for the others.
 
 **Limitation:**
 - "Data professionals" means analysts who also list a data scientist or data engineer role. This is my definition, and a different one could change the result.
 - Only 7 countries have at least 10 responses in the segment, and some medians rest on very few people (Sweden has 10, Italy has 11).
 - Spain and France have the same overall median (40,510 EUR), so France's fall from 4th to 6th partly reflects how that tie breaks.
-- None of the countries from the shortlist or reserve list has enough responses. Estonia has 1 response and Malta has 2, so Stack Overflow cannot validate them.
+- Neither shortlisted country has enough responses: Estonia has 1 response and Malta has 2, so Stack Overflow cannot validate them. Among the reserve countries, only Spain has at least 10 responses in the segment, and Slovenia appears only in the comparison with Eurostat, where the two sources differ by more than 10%.
 - Stack Overflow measures self-reported total compensation, including bonuses, before tax. Eurostat measures something different, and compares a median with an average, so the gaps show scale and not an exact validation.
 - Salaries were converted from USD to EUR at 1.0530 USD per EUR (ECB euro foreign exchange reference rate, average from January 3 to December 30, 2022).
 
