@@ -29,8 +29,6 @@ To run this project on your machine you need DuckDB and an SQL editor such as DB
    * `eu_reference` from `clean_eurostat_isoc_sks_itspt_ict_specialists_reference_2022.csv`
 3. Run the queries in the [queries](queries) folder in numerical order.
 
-`01_extract_so_analysts.sql` is only for reference. It shows how the Stack Overflow extract was made from the original survey file, which is not included in this repository.
-
 ## Schema Diagram
 
 All tables are joined by `country`. `eu_reference` is not joined: the queries read its values with subqueries by metric name.
