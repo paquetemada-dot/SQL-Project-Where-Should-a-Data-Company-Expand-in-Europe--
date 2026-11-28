@@ -443,6 +443,7 @@ Countries with very low salaries also pass the cost test. This may reflect a les
 ## Author
 
 Madalena Pacheco | [LinkedIn](https://www.linkedin.com/in/madalenapacheco18)
+
 © 2026 Madalena Pacheco. All rights reserved. Shared for viewing only, see the LICENSE file. Third-party data keeps its original license (see License section).
 
 Personal project using public data. Not affiliated with or endorsed by any employer.
