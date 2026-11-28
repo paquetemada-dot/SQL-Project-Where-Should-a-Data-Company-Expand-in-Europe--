@@ -17,7 +17,7 @@ Tools: the Stack Overflow extraction was done in SQL (DuckDB). All other cleanin
 
 Output: [dataset/clean/clean_so_analyst_2022.csv](../dataset/clean/clean_so_analyst_2022.csv)
 
-* Extracted the analysts from the original results.csv (104 MB): only respondents whose roles include "Data or business analyst" and with a valid salary. 1,940 rows. Query saved as queries/01_extract_so_analysts.sql.
+* Extracted the analysts from the original results.csv (104 MB): only respondents whose roles include "Data or business analyst" and with a valid salary. 1,940 rows. Query saved as [queries/01_extract_so_analysts.sql](../queries/01_extract_so_analysts.sql)
 * Removed the YearsCodePro column, because it is not used in the analysis.
 * Kept only the 32 European countries that are also in the Eurostat files: 1,940 to 597 rows. North Macedonia has no responses.
 * Renamed "Czech Republic" to "Czechia" to match Eurostat (14 rows renamed, 8 remaining after the later filters).
