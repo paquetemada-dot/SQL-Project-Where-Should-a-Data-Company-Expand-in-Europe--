@@ -57,7 +57,7 @@ Unit: thousand persons and % of total employment. Year: 2022.
 
 ## Graduates (educ_uoe_grad02)
 
-Output: dataset/clean/eurostat_educ_uoe_grad02_graduates_2022.csv
+Output: [dataset/clean/clean_eurostat_educ_uoe_grad02_graduates_2022.csv](../dataset/clean/clean_eurostat_educ_uoe_grad02_graduates_2022.csv)
 
 Unit: Number of graduates, tertiary education (levels 5 to 8), both sexes. Year: 2022.
 
@@ -69,7 +69,7 @@ Unit: Number of graduates, tertiary education (levels 5 to 8), both sexes. Year:
 
 ## EU reference (eu_reference)
 
-Output: dataset/clean/eu_reference.csv
+Output: [dataset/clean/clean_eurostat_isoc_sks_itspt_ict_specialists_reference_2022.csv](../dataset/clean/clean_eurostat_isoc_sks_itspt_ict_specialists_reference_2022.csv)
 
 * Created a new table with the EU-27 values taken out of the country files, so they cannot enter the join as a country.
 * Four rows: ict_specialists_pct (4.6), ict_specialists_thousand (9,370.1), graduates_total (4,260,058) and graduates_ict (193,682).
