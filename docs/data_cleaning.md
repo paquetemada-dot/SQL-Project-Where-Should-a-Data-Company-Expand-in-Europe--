@@ -47,7 +47,7 @@ Scope: Annual gross earnings, Information and communication (NACE J), companies 
 
 Output: [dataset/clean/clean_eurostat_isoc_sks_itspt_ict_specialists_2022.csv](../dataset/clean/clean_eurostat_isoc_sks_itspt_ict_specialists_2022.csv)
 
-Unit: thousand persons and % of total employment. Year: 2022.
+Unit: Thousand persons and % of total employment. Year: 2022.
 
 * Columns: Country, ict_specialists_thousand and ict_specialists_pct.
 * Removed the EU-27 aggregate row and moved its values (4.6% and 9,370.1 thousand) into eu_reference: 37 to 36 rows.
