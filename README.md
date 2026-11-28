@@ -26,7 +26,7 @@ To run this project on your machine you need DuckDB and an SQL editor such as DB
    * `earnings` from `clean_eurostat_earn_ses22_49_ict_salaries_2022.csv`
    * `ict_specialists` from `clean_eurostat_isoc_sks_itspt_ict_specialists_2022.csv`
    * `graduates` from `clean_eurostat_educ_uoe_grad02_graduates_2022.csv`
-   * `eu_reference` from `clean_eurostat_isoc_sks_itspt_ict_specialists_[COMPLETAR].csv`
+   * `eu_reference` from `clean_eurostat_isoc_sks_itspt_ict_specialists_reference_2022.csv`
 3. Run the queries in the [queries](queries) folder in numerical order.
 
 `01_extract_so_analysts.sql` is only for reference. It shows how the Stack Overflow extract was made from the original survey file, which is not included in this repository.
