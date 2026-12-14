@@ -40,6 +40,7 @@ All tables are joined by `country`. `eu_reference` is not joined, the queries re
 * Excel
 * DuckDB
 * DBeaver
+* Power BI
 
 ## License
 
