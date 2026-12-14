@@ -1,0 +1,34 @@
+"country","ict_specialists_pct","ict_grad_pct","salary_eur","ict_specialist_pct_continue","graduates_ict_continue","salary_eur_continue","passes_all"
+Estonia,6.6,9.59,39170,Continues,Continues,Continues,Passes all three
+Malta,5.0,5.76,39711,Continues,Continues,Continues,Passes all three
+Austria,5.0,5.26,71371,Continues,Continues,Does not continue,Fails
+Belgium,5.6,2.98,64457,Continues,Does not continue,Does not continue,Fails
+Bosnia and Herzegovina,1.6,5.93,17338,Does not continue,Continues,Continues,Fails
+Bulgaria,3.8,4.81,29014,Does not continue,Continues,Continues,Fails
+Croatia,3.8,5.2,28879,Does not continue,Continues,Continues,Fails
+Cyprus,4.4,2.34,45904,Does not continue,Does not continue,Continues,Fails
+Czechia,4.5,5.48,38300,Does not continue,Continues,Continues,Fails
+Denmark,5.7,5.55,84549,Continues,Continues,Does not continue,Fails
+Finland,7.6,8.05,64473,Continues,Continues,Does not continue,Fails
+France,4.3,4.06,56696,Does not continue,Does not continue,Does not continue,Fails
+Germany,5.0,5.48,71201,Continues,Continues,Does not continue,Fails
+Greece,2.5,3.63,27043,Does not continue,Does not continue,Continues,Fails
+Hungary,4.2,6.8,26627,Does not continue,Continues,Continues,Fails
+Iceland,4.2,4.02,86865,Does not continue,Does not continue,Does not continue,Fails
+Ireland,6.3,8.19,90616,Continues,Continues,Does not continue,Fails
+Italy,3.9,1.53,45696,Does not continue,Does not continue,Continues,Fails
+Latvia,4.4,5.43,32196,Does not continue,Continues,Continues,Fails
+Lithuania,4.4,4.99,42254,Does not continue,Continues,Continues,Fails
+Luxembourg,7.7,8.62,79882,Continues,Continues,Does not continue,Fails
+Netherlands,7.2,4.43,67248,Continues,Does not continue,Does not continue,Fails
+North Macedonia,3.3,7.87,19661,Does not continue,Continues,Continues,Fails
+Norway,5.1,5.57,84911,Continues,Continues,Does not continue,Fails
+Poland,3.7,4.26,30737,Does not continue,Does not continue,Continues,Fails
+Portugal,4.5,2.53,35317,Does not continue,Does not continue,Continues,Fails
+Romania,2.8,6.77,33894,Does not continue,Continues,Continues,Fails
+Serbia,3.6,7.18,26410,Does not continue,Continues,Continues,Fails
+Slovakia,4.3,4.78,30937,Does not continue,Continues,Continues,Fails
+Slovenia,4.5,4.75,42452,Does not continue,Continues,Continues,Fails
+Spain,4.3,5.23,39426,Does not continue,Continues,Continues,Fails
+Sweden,8.6,6.77,60864,Continues,Continues,Does not continue,Fails
+Switzerland,5.7,3.21,122373,Continues,Does not continue,Does not continue,Fails
