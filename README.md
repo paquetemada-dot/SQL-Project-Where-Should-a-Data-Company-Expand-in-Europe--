@@ -440,6 +440,7 @@ ORDER BY rank_seg;
 
 ### Interpretation
 Countries with very low salaries also pass the cost test. This may reflect a less mature ICT market, not an advantage.
+**A note on Portugal.** Portugal is my home country, so I checked how it performs. It passes only the cost test, with an average ICT salary of 35,317 EUR, 24.0% below the limit. It misses the talent test by 0.1 points (4.5% against 4.6%) and the pipeline test by a wide margin (2.53% of graduates in ICT against 4.55%). Czechia and Slovenia have the same talent gap but pass the pipeline test, which is why they appear in Question 2 and Portugal does not. This suggests that Portugal's main constraint is the flow of new ICT graduates rather than the current workforce, and, as above, its low salary may reflect a less mature ICT market rather than an advantage.
 
 ## Author
 
