@@ -331,9 +331,9 @@ ORDER BY closeness_rank;
 
 <br>
 
-This question looks specifically at people who work with data, while Questions 1 and 2 use ICT-wide figures. It tests whether the cost picture holds for the profile the company is most likely to hire.
+This question looks specifically at people who work with data, while Questions 1 and 2 use ICT-wide figures. It uses two groups from the Stack Overflow survey: **all analysts** are the respondents who selected "Data or business analyst", and **data professionals** are the subset who also selected data scientist or data engineer. It tests whether the cost picture holds for the profile the company is most likely to hire.
 
-**Hypothesis:** Data professionals would earn more than the average analyst, and this premium would be large enough to change the order of the countries.
+**Hypothesis:** The median salary of data professionals would be higher than that of all analysts, and the difference would be large enough to change the order of the countries in the salary ranking.
 
 **Result:** Mostly no. Among the 7 countries with at least 10 responses in both groups, the top four (Netherlands, Germany, Sweden and Spain) keep the same positions. Italy rises one place (6th to 5th) and France falls from 4th to 6th. Poland stays 7th.
 
