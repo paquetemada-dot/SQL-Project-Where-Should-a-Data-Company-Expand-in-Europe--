@@ -161,7 +161,8 @@ The other 31 countries fail for different reasons:
 
 **So what:** The talent and cost tests pull in opposite directions: Countries with a large ICT workforce tend to be expensive, and cheaper countries tend to have a smaller one. Only two countries balance both, so the next step is to compare Estonia and Malta on other criteria, such as geographic and political risk and the size of each market.
 
-<img width="1205" height="572" alt="image" src="https://github.com/user-attachments/assets/0a159d96-7be5-4778-8bb6-3837900bc5b5" />
+<img width="1203" height="591" alt="image" src="https://github.com/user-attachments/assets/ea5fce4f-50f7-41c8-bc2a-0e528b316ee3" />
+
 
 **Limitation:**
 - The result is sensitive to the thresholds. The talent benchmark is rounded to 4.6%, so Czechia and Slovenia (4.5%) fail by 0.1 points, and the Netherlands misses the pipeline test (4.43% against 4.55%).
