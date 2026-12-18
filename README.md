@@ -362,6 +362,8 @@ I also compared the Stack Overflow median with the Eurostat salary, for the 12 c
 
 **So what:** Estonia and Malta cannot be checked with this data. Among the reserve countries, only Spain has enough responses in the data professionals segment, so the premium cannot be confirmed for the others.
 
+<img width="1201" height="577" alt="image" src="https://github.com/user-attachments/assets/bb05d241-0d34-4fe3-ab48-028cd2c25431" />
+
 **Limitation:**
 - "Data professionals" means analysts who also list a data scientist or data engineer role. This is my definition, and a different one could change the result.
 - Only 7 countries have at least 10 responses in the segment, and some medians rest on very few people (Sweden has 10, Italy has 11).
