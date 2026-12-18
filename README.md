@@ -259,6 +259,8 @@ What the 21 countries that pass two tests miss:
 
 **So what:** Czechia and Slovenia are the closest reserve options, each 2.2% below the talent limit. The countries that miss only on cost are structurally expensive, so they are unlikely to become viable even if the cost cap is relaxed.
 
+<img width="1197" height="597" alt="image" src="https://github.com/user-attachments/assets/03051275-c1f8-4537-b7ae-ed6b8b1d449b" />
+
 **Limitation:**
 - Georgia, Montenegro and the United Kingdom appear in at least one of the other two Eurostat tables but not in the earnings table. The `INNER JOIN` leaves them out, so they were never tested and only 33 countries are ranked.
 - Talent shares are published with one decimal, so a gap of 0.1 points (2.2% of the limit) is within rounding. Czechia, Slovenia, Latvia and Lithuania could pass or fail with slightly different data.
