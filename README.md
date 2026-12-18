@@ -461,4 +461,4 @@ Madalena Pacheco | [LinkedIn](https://www.linkedin.com/in/madalenapacheco18)
 Personal project using public data. Not affiliated with or endorsed by any employer.
 
 **How I used AI:** 
-I used Claude to review my drafts, structure the README, and check numbers against the output files. 
+I wrote the analysis, queries and findings myself. I used Claude to review my drafts, structure the README, check numbers against the output files, and guide me through building the Power BI report (chart choices, DAX and Power Query steps, troubleshooting).
