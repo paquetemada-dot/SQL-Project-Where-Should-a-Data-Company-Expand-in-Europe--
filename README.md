@@ -110,6 +110,8 @@ All sources were reduced to 2022 and to the European countries present in every 
 
 ## Business Questions
 
+The interactive Power BI report, with all 33 countries, is in [`powerbi/europe_expansion.pbix`](powerbi/europe_expansion.pbix). Open it in Power BI Desktop. The data is embedded in the file.
+
 ### How I defined a "good" country
 
 The goal was to find countries where a company could build a team of ICT professionals, and where those professionals are in demand because the market is balanced. A country passes only if it meets all three tests:
@@ -159,7 +161,7 @@ The other 31 countries fail for different reasons:
 
 **So what:** The talent and cost tests pull in opposite directions: Countries with a large ICT workforce tend to be expensive, and cheaper countries tend to have a smaller one. Only two countries balance both, so the next step is to compare Estonia and Malta on other criteria, such as geographic and political risk and the size of each market.
 
-<img width="1202" height="677" alt="image" src="https://github.com/user-attachments/assets/2f2a1f4f-a6f7-401e-9b79-e069560c65d1" />
+<img width="1205" height="572" alt="image" src="https://github.com/user-attachments/assets/0a159d96-7be5-4778-8bb6-3837900bc5b5" />
 
 **Limitation:**
 - The result is sensitive to the thresholds. The talent benchmark is rounded to 4.6%, so Czechia and Slovenia (4.5%) fail by 0.1 points, and the Netherlands misses the pipeline test (4.43% against 4.55%).
