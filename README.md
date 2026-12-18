@@ -110,7 +110,7 @@ All sources were reduced to 2022 and to the European countries present in every 
 
 ## Business Questions
 
-The interactive Power BI report, with all 33 countries, is in [`powerbi/europe_expansion.pbix`](powerbi/europe_expansion.pbix). Open it in Power BI Desktop. The data is embedded in the file.
+The interactive Power BI report, with all 33 countries, is in [Power BI report](powerbi/1.%20Where%20Should%20a%20Data%20Company%20Expand%20in%20Europe.pbix). Open it in Power BI Desktop. The data is embedded in the file.
 
 ### How I defined a "good" country
 
